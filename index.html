@@ -54,10 +54,23 @@ a{color:inherit}
 .band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
 header{border-bottom:1px solid var(--line)}
 body>header{background:var(--head)}
-.cards{background:var(--card)}
+.card{background:var(--card)}
 .top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:flex-end;justify-content:space-between;padding:22px max(5vw,16px) 0}
 .top h1{margin:0;font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:700;letter-spacing:-.01em}
 .date{font-size:15px;color:var(--mute);margin-top:4px}
+.tag{font-size:15px;color:var(--ink);margin:6px 0 0;opacity:.85}
+/* özet sayfası */
+.ana{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px}
+@media(max-width:880px){.ana{grid-template-columns:minmax(0,1fr);gap:28px}}
+.ana h3{margin-top:0}
+.ana .blk+.blk{margin-top:28px}
+.ana .five{grid-template-columns:minmax(0,1fr)}
+.ana .cards .card{flex-basis:140px}
+.ana .card .num{font-size:22px}
+.alist{list-style:none;margin:0;padding:0}
+.alist li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.alist .t{font-weight:600;color:var(--mute);font-size:14px}
+.alist .l{display:block;font-size:12px;color:var(--mute);font-weight:600}
 select{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
 .lw{padding:0 max(5vw,16px)}
 .top.wrap,.lw.wrap{max-width:calc(1180px + 2*max(5vw,16px))}
@@ -85,21 +98,26 @@ section+section{border-top:1px solid var(--line)}
 /* piyasa */
 .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
 @media(max-width:880px){.grid{grid-template-columns:minmax(0,1fr)}}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-bottom:22px}
-.card{padding:14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-bottom:22px}
+.card{flex:1 1 160px;padding:14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .nm{font-size:13px;color:var(--mute);font-weight:600}
 .num{font-size:clamp(22px,2.5vw,27px);font-weight:600;line-height:1.2;white-space:nowrap;margin:4px 0 2px}
 .unit{font-size:13px;color:var(--mute);font-weight:500}
 .chg{font-weight:600;font-size:14px;white-space:nowrap}
 .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--mute)}
-.src{font-size:13px;color:var(--mute);margin-top:6px}
-.src a{color:var(--acc);text-decoration:none;font-weight:500}
+.src{font-size:12px;color:var(--mute);margin-top:6px;opacity:.8}
+.src a{color:inherit;text-decoration:none;font-weight:500}
+.src a:hover{color:var(--acc)}
 .src a:hover{text-decoration:underline}
+.card .src{font-size:11.5px}
 .board{background:var(--soft);border-radius:10px;padding:18px}
 .pnot{border-left:3px solid var(--acc);padding:2px 0 2px 16px;margin:0 0 26px}
 .pnot ul{margin:0;padding:0;list-style:none}
 .pnot li{padding:6px 0;font-size:15px}
 .pnot .src{margin-top:2px}
+.pnot.kisa li:nth-child(n+3){display:none}
+.more{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--acc);text-decoration:none;background:none;border:0;padding:6px 0;cursor:pointer;font-family:inherit}
+.more:hover{text-decoration:underline}
 .row{display:grid;grid-template-columns:7.4em minmax(0,1fr) 4.6em;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 .row:last-child{border-bottom:0}
 .track{position:relative;height:14px}
@@ -172,7 +190,7 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(
 <body>
 <header>
   <div class="top wrap">
-    <div><h1>Günün Özeti</h1><div class="date" id="meta">Veriler yükleniyor…</div></div>
+    <div><h1>Günün Özeti</h1><p class="tag">Her gün piyasalar, gündem, spor ve şirket haberleri; her bilgi kaynağıyla.</p><div class="date" id="meta">Veriler yükleniyor…</div></div>
     <div class="ctl"><label class="sw"><input type="checkbox" id="koyu" role="switch" aria-label="Koyu tema"><span class="tr"></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></label>
     <select id="arsiv" aria-label="Geçmiş bültenler"><option value="">Güncel bülten</option></select></div>
   </div>
@@ -180,10 +198,22 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(
   <div class="tape" aria-label="Piyasa şeridi"><div class="tape-in" id="tape"></div></div>
 </header>
 <nav class="scroll" aria-label="Bölümler">
-  <a href="#piyasalar">Piyasalar</a><a href="#takvim">Takvim</a><a href="#bes">5 şey</a><a href="#ekonomi">Ekonomi</a><a href="#spor">Spor</a><a href="#teknoloji">Teknoloji</a><a href="#sirketler">Şirketler</a>
+  <a href="#ana">Özet</a><a href="#piyasalar">Piyasalar</a><a href="#takvim">Takvim</a><a href="#bes">5 şey</a><a href="#ekonomi">Ekonomi</a><a href="#spor">Spor</a><a href="#teknoloji">Teknoloji</a><a href="#sirketler">Şirketler</a>
 </nav>
 
 <main>
+<section class="band" id="ana"><div class="wrap">
+  <h2>Bugün bir bakışta</h2><p class="sub">Günün en önemli gelişmeleri, rakamları, takvimi ve maçları. Ayrıntılar üstteki sekmelerde.</p>
+  <div class="ana">
+    <div class="blk"><h3>Bugün bilmeniz gereken 5 şey</h3><ol class="five" id="aFive"></ol></div>
+    <div>
+      <div class="blk"><h3>Öne çıkan rakamlar</h3><div class="cards" id="aCards"></div><a class="more" href="#piyasalar">Tüm piyasalar →</a></div>
+      <div class="blk"><h3>Bugün takvimde</h3><ul class="alist" id="aCal"></ul><a class="more" href="#takvim">Haftanın takvimi →</a></div>
+      <div class="blk"><h3>Bugünün maçları</h3><ul class="alist" id="aMac"></ul><a class="more" href="#spor">Tüm spor →</a></div>
+    </div>
+  </div>
+</div></section>
+
 <section class="band" id="piyasalar"><div class="wrap">
   <h2>Piyasalar</h2><p class="sub">Son kapanış değerleri ve günlük değişim.<span class="st" id="st-piyasalar"></span></p>
   <div class="pnot" id="pnot" hidden></div>
@@ -262,7 +292,9 @@ function render(){
   $('moreCards').innerHTML=[['dunya','Avrupa ve Asya'],['emtia','Emtia'],['kripto','Kripto'],['faiz','Faiz ve dolar']].map(([g,n])=>{const r=P.filter(m=>m.grup===g);return r.length?`<h3>${n}</h3><div class="cards">${r.map(card).join('')}</div>`:''}).join('');
   const PN=(Array.isArray(data.piyasa_notlari)?data.piyasa_notlari:[]).filter(ok);
   $('pnot').hidden=!PN.length;
-  $('pnot').innerHTML=PN.length?`<h3>Piyasada bugün</h3><ul>${PN.map(x=>`<li>${esc(x.metin)}${src(x.kaynak)}</li>`).join('')}</ul>`:'';
+  $('pnot').classList.add('kisa');
+  $('pnot').innerHTML=PN.length?`<h3>Piyasada bugün</h3><ul>${PN.map(x=>`<li>${esc(x.metin)}${src(x.kaynak)}</li>`).join('')}</ul>${PN.length>2?`<button type="button" class="more" id="pnotBtn">Devamını göster (${PN.length-2})</button>`:''}`:'';
+  renderAna(P);
   const W=P.filter(m=>typeof m.degisim==='number');const mx=Math.max(0.5,...W.map(m=>Math.abs(m.degisim)));
   $('bars').innerHTML=W.map(m=>{const w=Math.abs(m.degisim)/mx*50,l=m.degisim<0?50-w:50,c=cls(m.degisim);return `<div class="row"><span>${esc(m.ad)}</span><div class="track"><div class="bar" style="left:${l}%;width:${w}%;background:var(--${c==='down'?'down':'up'})"></div></div><span class="pc ${c}">${esc(pct(m.degisim))}</span></div>`}).join('')||'<p class="sub">Veri yok.</p>';
   renderNews();
@@ -276,6 +308,21 @@ function render(){
   $('calEko').innerHTML=E.length?`<table class="cal stack"><thead><tr><th>Zaman</th><th>Olay</th><th>Beklenti</th><th>Önceki</th></tr></thead><tbody>${E.map(e=>`<tr class="${e.tarih===today?'today':''}"><td class="when">${gun(e.tarih)}${e.saat?' '+esc(e.saat):''}</td><td>${esc(e.olay)}<span class="badge">${esc(e.ulke||'')}</span>${src(e.kaynak)}</td><td>${esc(e.beklenti||'')}</td><td>${esc(e.onceki||'')}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">Kaynaklı takvim verisi yok.</div>';
   $('calSir').innerHTML=C.length?`<table class="cal stack"><thead><tr><th>Tarih</th><th>Şirket</th><th>Olay</th></tr></thead><tbody>${C.map(c=>`<tr class="${c.tarih===today?'today':''}"><td class="when">${gun(c.tarih)}</td><td><span class="tk">${esc(c.kod)}</span></td><td><b>${esc(c.olay)}</b>${c.detay?' · '+esc(c.detay):''}${src(c.kaynak)}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">Önümüzdeki 14 günde takip listenizde planlı bilanço, temettü veya genel kurul yok.</div>';
   renderSir();
+}
+function renderAna(P){
+  const B=(Array.isArray(data.bes)?data.bes:[]).filter(ok).slice(0,5);
+  $('aFive').innerHTML=B.map(x=>`<li><div><b>${esc(x.baslik)}</b>${x.ozet?`<p>${esc(x.ozet)}</p>`:''}${src(x.kaynak)}</div></li>`).join('')||'<div class="empty">Bu bölüm bir sonraki tam bültende (10:00) dolacak.</div>';
+  const KEY=['BIST 100','USD/TRY','EUR/TRY','Gram altın','S&P 500','Brent petrol'];
+  const K=KEY.map(n=>P.find(m=>m.ad===n)).filter(Boolean);
+  $('aCards').innerHTML=K.map(card).join('')||'<div class="empty">Doğrulanmış veri yok.</div>';
+  const today=data.tarih||'';
+  const E=((data.takvim||{}).ekonomi||[]).filter(e=>ok(e)&&e.tarih===today);
+  $('aCal').innerHTML=E.length?E.map(e=>`<li><span class="t">${esc(e.saat||'')}</span><span><span class="l">${esc(e.ulke||'')}</span>${esc(e.olay)}</span></li>`).join(''):'<li><span class="t"></span><span>Bugün takvimde önemli veri yok.</span></li>';
+  const TR=/Galatasaray|Fenerbah|Beşiktaş|Besiktas|Trabzonspor|Başakşehir|Anadolu Efes|Türkiye|Samsunspor|Göztepe/i;
+  const RANK=['Şampiyonlar Ligi','Süper Lig','Avrupa Ligi','Konferans Ligi','Milli Takım','EuroLeague','Premier Lig','La Liga','Serie A','Bundesliga','Ligue 1','NBA','Basketbol Süper Ligi','Formula 1'];
+  const r=m=>(TR.test((m.ev||'')+' '+(m.dep||''))?-100:0)+(RANK.indexOf(m.lig)<0?50:RANK.indexOf(m.lig));
+  const M=((data.maclar||{}).bugun||[]).filter(ok).slice().sort((a,b)=>r(a)-r(b)||String(a.saat).localeCompare(String(b.saat))).slice(0,6);
+  $('aMac').innerHTML=M.length?M.map(m=>`<li><span class="t">${esc(m.saat||'')}</span><span><span class="l">${esc(m.lig||'')}${m.gece?' · gece':''}</span>${esc(m.ev)}${m.dep?' – '+esc(m.dep):''}</span></li>`).join(''):'<li><span class="t"></span><span>Bugün listede maç yok.</span></li>';
 }
 function renderSir(){
   if(!data)return;
@@ -328,15 +375,16 @@ const setKoyu=on=>{document.documentElement.classList.toggle('koyu',on);{const m
 {let on=false;try{on=localStorage.getItem('koyu')==='1'}catch(_){}setKoyu(on)}
 $('koyu').addEventListener('change',e=>setKoyu(e.target.checked));
 $('lsw').addEventListener('click',e=>{const b=e.target.closest('.sb');if(!b)return;liste=b.dataset.l==='benim'?'benim':'genel';try{localStorage.setItem('liste',liste)}catch(_){}renderSir()});
-const VIEWS=['piyasalar','takvim','bes','ekonomi','spor','teknoloji','sirketler'];
+const VIEWS=['ana','piyasalar','takvim','bes','ekonomi','spor','teknoloji','sirketler'];
 function show(v){
-  if(!VIEWS.includes(v))v='piyasalar';
+  if(!VIEWS.includes(v))v='ana';
   const sec=KONU[v]?'gundem':v;
   for(const s of document.querySelectorAll('main>section'))s.classList.toggle('on',s.id===sec);
   for(const a of document.querySelectorAll('nav a')){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
   if(KONU[v]){document.querySelector('#gundem h2').textContent=KONU[v];if(konu!==v)setKonu(v)}
 }
-document.querySelector('nav').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const v=a.getAttribute('href').slice(1);show(v);try{history.replaceState(null,'','#'+v)}catch(_){}window.scrollTo(0,0)});
+$('pnot').addEventListener('click',e=>{if(e.target.id==='pnotBtn'){$('pnot').classList.remove('kisa');e.target.remove()}});
+document.addEventListener('click',e=>{const a=e.target.closest('nav a, a.more');if(!a||!VIEWS.includes(a.getAttribute('href').slice(1)))return;e.preventDefault();const v=a.getAttribute('href').slice(1);show(v);try{history.replaceState(null,'','#'+v)}catch(_){}window.scrollTo(0,0)});
 let v0='';try{v0=decodeURIComponent(location.hash.slice(1))}catch(_){}
 show(v0);
 render();
