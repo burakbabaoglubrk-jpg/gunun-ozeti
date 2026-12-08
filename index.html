@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Günün Özeti</title>
+<meta name="claude:search" content="Kişisel günlük haber ve piyasa özeti sitesi. Sade siyah-beyaz bir finans gazetesi ön sayfası gibi: BIST 100, döviz, altın ve ABD endeksleri, ekonomi, spor ve teknoloji haberleri lig ve konu filtreleriyle, takip edilen şirketlerin KAP ve SEC gelişmeleri; her bilgi kaynak bağlantılı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin, ciddi bir gazete ön sayfası; renk değil yazı konuşur.
+   IDEA: basılı finans gazetesinin siyah-beyaz piyasa sayfası.
+   PICTURE: üstte ince fiyat şeridi, altında büyük rakamlı piyasa kartları ve sıfır çizgili değişim çubukları.
+   COLOUR/TYPE: beyaz zemin, siyah yazı, tek vurgu koyu lacivert; yeşil/kırmızı yalnız değişim rakamlarında. Space Grotesk + Inter.
+   LAYOUT: başlık + özet, şerit, piyasalar, sekmeli gündem, iki sütun şirketler; telefonda tek sütun. */
+:root{color-scheme:light;
+--bg:light-dark(#cdd8e4,#0b0e14);--ink:light-dark(#111318,#eceef3);--mute:light-dark(#435064,#8f96a6);
+--line:light-dark(#b2c1d3,#232836);--soft:light-dark(#dde5ee,#121621);--head:light-dark(#b9c8da,#121621);--card:light-dark(#e2e9f1,transparent);
+--acc:light-dark(#1f4a76,#8fb0ff);--up:light-dark(#08683a,#3ccf8e);--down:light-dark(#a8201a,#ff7a6e)}
+:root[data-theme]{color-scheme:light}
+:root.koyu,:root.koyu[data-theme]{color-scheme:dark}
+.sw{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:12px;font-weight:500;color:var(--mute);cursor:pointer;user-select:none;opacity:.6;transition:opacity .2s}
+.sw svg{display:block}
+.sw:hover,.sw:focus-within{opacity:1}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.sw .tr{width:30px;height:17px;border-radius:999px;background:var(--line);position:relative;transition:background .2s}
+.sw .tr::after{content:"";position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;background:var(--card,#fff);box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
+.sw input:checked+.tr{background:var(--mute)}
+.sw input:checked+.tr::after{transform:translateX(13px);background:#fff}
+.sw input:focus-visible+.tr{outline:2px solid var(--acc);outline-offset:2px}
+.ctl{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,.tk{font-family:"Space Grotesk",Inter,sans-serif}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+header{border-bottom:1px solid var(--line)}
+body>header{background:var(--head)}
+.cards{background:var(--card)}
+.top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:flex-end;justify-content:space-between;padding:22px max(5vw,16px) 0}
+.top h1{margin:0;font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:700;letter-spacing:-.01em}
+.date{font-size:15px;color:var(--mute);margin-top:4px}
+select{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
+.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.4;max-width:62ch;margin:16px 0 20px;padding:0 max(5vw,16px);text-wrap:balance}
+.tape{border-top:1px solid var(--line);overflow:hidden;white-space:nowrap;font-size:14px}
+.tape-in{display:inline-flex;gap:32px;padding:11px 16px;animation:kay 45s linear infinite}
+.tape:hover .tape-in{animation-play-state:paused}
+.tape b{font-family:"Space Grotesk";font-weight:600}
+.t-up{color:var(--up)}.t-down{color:var(--down)}.t-flat{color:var(--mute)}
+@keyframes kay{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tape-in{animation:none;flex-wrap:wrap;white-space:normal}}
+nav.scroll{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);background:var(--head);border-bottom:1px solid var(--line)}
+nav.scroll{position:sticky;top:0;z-index:5}
+nav a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--acc)}
+main>section:not(.on){display:none}
+#tabs{display:none}
+nav a{flex:none;text-decoration:none;padding:14px 12px;font-weight:600;font-size:15px;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+html{scroll-padding-top:64px}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 4px;font-weight:700}
+h3{font-size:15px;margin:0 0 10px;color:var(--mute);font-weight:600;font-family:Inter,sans-serif}
+.sub{color:var(--mute);margin:0 0 20px;font-size:15px}
+.st{display:inline-block;margin-left:8px;font-size:13px;color:var(--acc);font-weight:600;white-space:nowrap}
+section+section{border-top:1px solid var(--line)}
+/* piyasa */
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+@media(max-width:880px){.grid{grid-template-columns:minmax(0,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-bottom:22px}
+.card{padding:14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nm{font-size:13px;color:var(--mute);font-weight:600}
+.num{font-size:clamp(22px,2.5vw,27px);font-weight:600;line-height:1.2;white-space:nowrap;margin:4px 0 2px}
+.unit{font-size:13px;color:var(--mute);font-weight:500}
+.chg{font-weight:600;font-size:14px;white-space:nowrap}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--mute)}
+.src{font-size:13px;color:var(--mute);margin-top:6px}
+.src a{color:var(--acc);text-decoration:none;font-weight:500}
+.src a:hover{text-decoration:underline}
+.board{background:var(--soft);border-radius:10px;padding:18px}
+.pnot{border-left:3px solid var(--acc);padding:2px 0 2px 16px;margin:0 0 26px}
+.pnot ul{margin:0;padding:0;list-style:none}
+.pnot li{padding:6px 0;font-size:15px}
+.pnot .src{margin-top:2px}
+.row{display:grid;grid-template-columns:7.4em minmax(0,1fr) 4.6em;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row:last-child{border-bottom:0}
+.track{position:relative;height:14px}
+.track::before{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;width:1px;background:var(--mute);opacity:.5}
+.bar{position:absolute;top:2px;height:10px;border-radius:2px}
+.pc{text-align:right;font-weight:600;white-space:nowrap}
+/* gündem */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:14px;overflow-x:auto}
+.tab{flex:none;min-height:46px;padding:0 14px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--mute);font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc)}
+.tab .n{font-size:13px;font-weight:500;color:var(--mute);margin-left:4px}
+.subs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px}
+.sb{flex:none;min-height:38px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:500;cursor:pointer}
+.sb[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));column-gap:28px}
+.item{padding:16px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:5px}
+.item.big{grid-column:1/-1;padding:4px 0 22px;border-top:0}
+.item.big b{font-family:"Space Grotesk";font-size:clamp(22px,2.6vw,30px);line-height:1.2;font-weight:600}
+.item.big p{font-size:17px;max-width:70ch}
+.meta2{font-size:12px;font-weight:600;color:var(--mute)}
+.item b{font-size:17px;line-height:1.3;font-weight:600}
+.item p{margin:0;font-size:15px}
+/* şirketler */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:880px){.cols{grid-template-columns:minmax(0,1fr)}}
+.co{padding:14px 0;border-top:1px solid var(--line)}
+.co header{display:flex;gap:10px;align-items:center;margin-bottom:4px;border:0}
+.tk{font-weight:700;border:1.5px solid var(--ink);border-radius:5px;padding:0 7px;font-size:13px}
+.co ul{margin:0;padding:0;list-style:none}
+.co li{padding:5px 0;font-size:15px}
+.ty{font-size:12px;font-weight:600;color:var(--mute);margin-right:6px}
+.quiet{font-size:14px;color:var(--mute)}
+.empty{border:1px dashed var(--line);border-radius:10px;padding:20px;color:var(--mute)}
+/* 5 şey */
+.five{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));column-gap:28px;counter-reset:f}
+.five li{counter-increment:f;display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:14px 0;border-top:1px solid var(--line)}
+.five li::before{content:counter(f);font-family:"Space Grotesk";font-weight:700;font-size:26px;line-height:1.1;color:var(--acc)}
+.five b{font-size:17px;line-height:1.3;font-weight:600;display:block;margin-bottom:4px}
+.five p{margin:0;font-size:15px}
+/* takvim */
+.cal{width:100%;border-collapse:collapse;font-size:15px}
+.cal th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+.cal td{padding:10px 10px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.cal .when{white-space:nowrap;font-weight:600}
+.cal .today td{background:var(--soft)}
+.cal .src{margin-top:2px}
+.dh{font-size:13px;font-weight:600;color:var(--mute);margin:22px 0 6px}
+.badge{font-size:11px;font-weight:700;border:1px solid var(--ink);border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:2px}
+/* maçlar */
+.mac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-bottom:26px}
+@media(max-width:880px){.mac{grid-template-columns:minmax(0,1fr)}}
+.mac details{border-top:1px solid var(--line)}
+.mac summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:44px;font-weight:600;font-size:15px}
+.mac summary::-webkit-details-marker{display:none}
+.mac summary::after{content:"+";font-family:"Space Grotesk";font-size:20px;color:var(--mute);margin-left:10px}
+.mac details[open] summary::after{content:"–"}
+.mac summary .c{font-weight:500;color:var(--mute);font-size:14px;margin-left:auto}
+.mm{display:grid;grid-template-columns:3.4em minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;padding:7px 0;font-size:15px;border-top:1px dashed var(--line)}
+.mm .t{font-weight:600;color:var(--mute);font-size:14px;white-space:nowrap}
+.mm .h{text-align:right}.mm .s{font-family:"Space Grotesk";font-weight:700;min-width:3.2em;text-align:center;white-space:nowrap}
+.mm .v{color:var(--mute);font-size:13px;min-width:3.2em;text-align:center}
+.mnote{font-size:13px;color:var(--mute);margin:8px 0 0}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:600px){.row{grid-template-columns:6.2em minmax(0,1fr) 4.2em}
+.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar{transition:width .6s ease,left .6s ease}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <div class="top wrap">
+    <div><h1>Günün Özeti</h1><div class="date" id="meta">Veriler yükleniyor…</div></div>
+    <div class="ctl"><label class="sw"><input type="checkbox" id="koyu" role="switch" aria-label="Koyu tema"><span class="tr"></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></label>
+    <select id="arsiv" aria-label="Geçmiş bültenler"><option value="">Güncel bülten</option></select></div>
+  </div>
+  <p class="lead wrap" id="ozet"></p>
+  <div class="tape" aria-label="Piyasa şeridi"><div class="tape-in" id="tape"></div></div>
+</header>
+<nav class="scroll" aria-label="Bölümler">
+  <a href="#piyasalar">Piyasalar</a><a href="#takvim">Takvim</a><a href="#bes">5 şey</a><a href="#ekonomi">Ekonomi</a><a href="#spor">Spor</a><a href="#teknoloji">Teknoloji</a><a href="#sirketler">Şirketler</a>
+</nav>
+
+<main>
+<section class="band" id="piyasalar"><div class="wrap">
+  <h2>Piyasalar</h2><p class="sub">Son kapanış değerleri ve günlük değişim.<span class="st" id="st-piyasalar"></span></p>
+  <div class="pnot" id="pnot" hidden></div>
+  <div class="grid">
+    <div><h3>Türkiye</h3><div class="cards" id="trCards"></div><h3>ABD (son seans)</h3><div class="cards" id="usCards"></div><div id="moreCards"></div></div>
+    <div class="board"><h3>Günlük değişim</h3><div id="bars"></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="takvim" hidden><div class="wrap">
+  <h2>Takvim</h2><p class="sub">Bugün ve önümüzdeki günlerde açıklanacak veriler, takip listenizdeki şirketlerin tarihleri. Saatler TSİ.<span class="st" id="st-takvim"></span></p>
+  <div class="cols">
+    <div><h3>Ekonomik veriler ve kararlar</h3><div id="calEko"></div></div>
+    <div><h3>Takip listesi: bilanço, temettü, genel kurul</h3><div id="calSir"></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="bes" hidden><div class="wrap">
+  <h2>Bugün bilmeniz gereken 5 şey</h2><p class="sub">Günün en önemli gelişmeleri, kaynaklarıyla.<span class="st" id="st-bes"></span></p>
+  <ol class="five" id="five"></ol>
+</div></section>
+
+<section class="band" id="gundem"><div class="wrap">
+  <h2>Gündem</h2><p class="sub">Son 24 saatin haberleri, her biri kaynağıyla.<span class="st" id="st-gundem"></span></p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="subs" id="subs" role="group" aria-label="Alt başlık"></div>
+  <div class="mac" id="mac" hidden></div>
+  <div class="news" id="news"></div>
+</div></section>
+
+<section class="band" id="sirketler"><div class="wrap">
+  <h2>Şirketler</h2><p class="sub">Türkiye ve dünya ekonomisini etkileyen şirketlerde son 48 saat: KAP/SEC bildirimleri, bilançolar, CEO açıklamaları ve önemli haberler.<span class="st" id="st-sirketler"></span></p>
+  <div class="subs" id="lsw" role="group" aria-label="Liste" hidden><button type="button" class="sb" data-l="genel">Genel liste</button><button type="button" class="sb" data-l="benim">Benim listem</button></div>
+  <div class="cols">
+    <div><h3>Borsa İstanbul</h3><div id="bist"></div><p class="quiet" id="bistQ"></p></div>
+    <div><h3>Dünya</h3><div id="abd"></div><p class="quiet" id="abdQ"></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <p style="margin:0 0 6px">Bu sayfa yalnızca bilgilendirme amaçlı bir özettir; yatırım tavsiyesi değildir.</p>
+  <p style="margin:0">Her gün 01:00 (maçlar, ABD kapanışı), 10:00 (tam bülten) ve 18:30 (BIST kapanışı, akşam haberleri) güncellenir. Kaynağı doğrulanamayan bilgi sayfaya konmaz.</p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>typeof u==='string'&&u.startsWith('https://')?u:null;
+const ok=x=>x&&x.kaynak&&safe(x.kaynak.url);
+const src=k=>{const u=k&&safe(k.url);return u?`<div class="src"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(k.ad||'Kaynak')} ↗</a>${k.zaman?' · '+esc(k.zaman):''}</div>`:''};
+const cls=v=>typeof v!=='number'?'flat':v>0?'up':v<0?'down':'flat';
+const pct=v=>typeof v==='number'?(v>0?'+':'')+v.toFixed(2).replace('.',',')+'%':'';
+const arr=v=>typeof v==='number'?(v>0?'▲':v<0?'▼':''):'';
+const KONU={ekonomi:'Ekonomi',spor:'Spor',teknoloji:'Teknoloji'};
+let data=null,konu='ekonomi',alt='';
+let liste='genel';try{if(localStorage.getItem('liste')==='benim')liste='benim'}catch(_){}
+const TZ={timeZone:'Europe/Istanbul'};
+const stamp=k=>{const v=data&&data.bolumler&&data.bolumler[k];const d=new Date(v||'');return v&&!isNaN(d)?d.toLocaleDateString('tr-TR',{...TZ,day:'numeric',month:'short'})+' '+d.toLocaleTimeString('tr-TR',{...TZ,hour:'2-digit',minute:'2-digit'}):''};
+
+function card(m){const c=cls(m.degisim);return `<div class="card"><div class="nm">${esc(m.ad)}</div><div class="num">${esc(m.deger)} <span class="unit">${esc(m.birim||'')}</span></div><span class="chg ${c}">${typeof m.degisim==='number'?arr(m.degisim)+' '+esc(pct(m.degisim)):esc(m.fark||'')}</span>${src(m.kaynak)}</div>`}
+function setKonu(k){konu=k;alt='';renderNews()}
+function render(){
+  if(!data){$('bes').hidden=$('takvim').hidden=true;for(const id of ['trCards','usCards','moreCards','pnot','bars','news','bist','abd','tape','tabs','subs'])$(id).innerHTML='';$('ozet').textContent='';$('trCards').innerHTML='<div class="empty">Henüz bülten yok. İlk bülten yazıldığında burada görünecek.</div>';$('bistQ').textContent=$('abdQ').textContent='';return}
+  const d=new Date(data.guncelleme||'');
+  $('meta').textContent=(data.tarih?new Date(data.tarih+'T12:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric',weekday:'long'}):'')+(isNaN(d)?'':' · '+d.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})+' güncellendi');
+  $('ozet').textContent=data.ozet||'';
+  for(const k of ['piyasalar','takvim','bes','gundem','sirketler']){const s=stamp(k);$('st-'+k).textContent=s?s+' güncellendi':''}
+  const P=(Array.isArray(data.piyasalar)?data.piyasalar:[]).filter(ok);
+  const t=P.map(m=>`<span>${esc(m.ad)} <b>${esc(m.deger)}</b> <span class="t-${cls(m.degisim)}">${arr(m.degisim)} ${esc(pct(m.degisim))}</span></span>`).join('');
+  $('tape').innerHTML=t+t;
+  const tr=P.filter(m=>m.grup==='tr'),us=P.filter(m=>m.grup==='us');
+  $('trCards').innerHTML=tr.map(card).join('')||'<div class="empty">Doğrulanmış veri yok.</div>';
+  $('usCards').innerHTML=us.map(card).join('')||'<div class="empty">Doğrulanmış veri yok.</div>';
+  $('moreCards').innerHTML=[['dunya','Avrupa ve Asya'],['emtia','Emtia'],['kripto','Kripto'],['faiz','Faiz ve dolar']].map(([g,n])=>{const r=P.filter(m=>m.grup===g);return r.length?`<h3>${n}</h3><div class="cards">${r.map(card).join('')}</div>`:''}).join('');
+  const PN=(Array.isArray(data.piyasa_notlari)?data.piyasa_notlari:[]).filter(ok);
+  $('pnot').hidden=!PN.length;
+  $('pnot').innerHTML=PN.length?`<h3>Piyasada bugün</h3><ul>${PN.map(x=>`<li>${esc(x.metin)}${src(x.kaynak)}</li>`).join('')}</ul>`:'';
+  const W=P.filter(m=>typeof m.degisim==='number');const mx=Math.max(0.5,...W.map(m=>Math.abs(m.degisim)));
+  $('bars').innerHTML=W.map(m=>{const w=Math.abs(m.degisim)/mx*50,l=m.degisim<0?50-w:50,c=cls(m.degisim);return `<div class="row"><span>${esc(m.ad)}</span><div class="track"><div class="bar" style="left:${l}%;width:${w}%;background:var(--${c==='down'?'down':'up'})"></div></div><span class="pc ${c}">${esc(pct(m.degisim))}</span></div>`}).join('')||'<p class="sub">Veri yok.</p>';
+  renderNews();
+  const B=(Array.isArray(data.bes)?data.bes:[]).filter(ok).slice(0,5);
+  $('bes').hidden=false;
+  $('five').innerHTML=B.map(x=>`<li><div><b>${esc(x.baslik)}</b>${x.ozet?`<p>${esc(x.ozet)}</p>`:''}${src(x.kaynak)}</div></li>`).join('')||'<div class="empty">Bu bölüm bir sonraki tam bültende (10:00) dolacak.</div>';
+  const T=data.takvim||{};const E=(Array.isArray(T.ekonomi)?T.ekonomi:[]).filter(ok),C=(Array.isArray(T.sirket)?T.sirket:[]).filter(ok);
+  $('takvim').hidden=false;
+  const today=data.tarih||'';
+  const gun=t=>/^\d{4}-\d{2}-\d{2}$/.test(t||'')?(t===today?'Bugün':new Date(t+'T12:00:00').toLocaleDateString('tr-TR',{weekday:'short',day:'numeric',month:'short'})):esc(t);
+  $('calEko').innerHTML=E.length?`<table class="cal stack"><thead><tr><th>Zaman</th><th>Olay</th><th>Beklenti</th><th>Önceki</th></tr></thead><tbody>${E.map(e=>`<tr class="${e.tarih===today?'today':''}"><td class="when">${gun(e.tarih)}${e.saat?' '+esc(e.saat):''}</td><td>${esc(e.olay)}<span class="badge">${esc(e.ulke||'')}</span>${src(e.kaynak)}</td><td>${esc(e.beklenti||'')}</td><td>${esc(e.onceki||'')}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">Kaynaklı takvim verisi yok.</div>';
+  $('calSir').innerHTML=C.length?`<table class="cal stack"><thead><tr><th>Tarih</th><th>Şirket</th><th>Olay</th></tr></thead><tbody>${C.map(c=>`<tr class="${c.tarih===today?'today':''}"><td class="when">${gun(c.tarih)}</td><td><span class="tk">${esc(c.kod)}</span></td><td><b>${esc(c.olay)}</b>${c.detay?' · '+esc(c.detay):''}${src(c.kaynak)}</td></tr>`).join('')}</tbody></table>`:'<div class="empty">Önümüzdeki 14 günde takip listenizde planlı bilanço, temettü veya genel kurul yok.</div>';
+  renderSir();
+}
+function renderSir(){
+  if(!data)return;
+  const S=Array.isArray(data.sirketler)?data.sirketler:[];
+  const co=c=>{const g=(c.gelismeler||[]).filter(ok);return g.length?`<article class="co"><header><span class="tk">${esc(c.kod)}</span><b>${esc(c.ad)}</b></header><ul>${g.map(x=>`<li>${x.tur?`<span class="ty">${esc(x.tur)}</span>`:''}${esc(x.metin)}${src(x.kaynak)}</li>`).join('')}</ul></article>`:''};
+  const LS=data.listeler&&typeof data.listeler==='object'?data.listeler:null;
+  const L=LS&&LS[liste];
+  $('lsw').hidden=!LS;
+  for(const b of $('lsw').querySelectorAll('.sb'))b.setAttribute('aria-pressed',b.dataset.l===liste);
+  const none='<div class="empty">Son 48 saatte kaynaklı önemli gelişme yok.</div>';
+  for(const [k,el] of [['bist','bist'],['dunya','abd']]){
+    if(L){
+      const M=Array.isArray(L[k])?L[k]:[];
+      const has=m=>S.find(c=>String(c.kod).toUpperCase()===String(m.kod).toUpperCase()&&(c.gelismeler||[]).some(ok));
+      $(el).innerHTML=M.map(m=>{const c=has(m);return c?co({...c,ad:c.ad||m.ad}):''}).join('')||none;
+      const q=M.filter(m=>!has(m)).map(m=>m.kod);
+      $(el+'Q').textContent=q.length?'Son 48 saatte önemli gelişme yok: '+q.join(', ')+'.':'';
+    }else{
+      $(el).innerHTML=S.filter(c=>c.borsa===k||(k==='dunya'&&c.borsa==='abd')).map(co).join('')||none;
+      const q=(data.sessiz||{})[k==='dunya'?'abd':k]||[];
+      $(el+'Q').textContent=q.length?'Son 48 saatte önemli gelişme yok: '+q.join(', ')+'.':'';
+    }
+  }
+}
+function renderNews(){
+  const all=(data&&Array.isArray(data.gundem)?data.gundem:[]).filter(ok);
+  $('tabs').innerHTML=Object.entries(KONU).map(([k,n])=>`<button type="button" role="tab" class="tab" data-k="${k}" aria-selected="${k===konu}">${n}<span class="n">${all.filter(x=>x.konu===k).length}</span></button>`).join('');
+  const L=all.filter(n=>n.konu===konu);
+  const MM=konu==='spor'&&data&&data.maclar?[...(Array.isArray(data.maclar.bugun)?data.maclar.bugun:[]),...(Array.isArray(data.maclar.dun)?data.maclar.dun:[])].filter(ok).map(m=>m.lig):[];
+  const alts=[...new Set([...L.map(n=>n.alt),...MM].filter(Boolean))];
+  $('subs').innerHTML=alts.length>1?['',...alts].map(a=>`<button type="button" class="sb" data-a="${esc(a)}" aria-pressed="${a===alt}">${a?esc(a):'Tümü'}</button>`).join(''):'';
+  renderMac();
+  const N=L.filter(n=>!alt||n.alt===alt);
+  $('news').innerHTML=N.length?N.map((n,i)=>`<article class="item${i===0&&!alt?' big':''}"><span class="meta2">${[n.alt,n.bolge].filter(Boolean).map(esc).join(' · ')}</span><b>${esc(n.baslik)}</b>${n.ozet?`<p>${esc(n.ozet)}</p>`:''}${src(n.kaynak)}</article>`).join(''):'<div class="empty">Bu başlıkta kaynaklı haber yok.</div>';
+}
+function renderMac(){
+  const M=data&&data.maclar;
+  if(konu!=='spor'||!M){$('mac').hidden=true;$('mac').innerHTML='';return}
+  const block=(title,list,res)=>{
+    const L=(Array.isArray(list)?list:[]).filter(m=>ok(m)&&(!alt||m.lig===alt));
+    const g={};for(const m of L)(g[m.lig||'Diğer']??=[]).push(m);
+    const body=Object.entries(g).map(([lig,ms])=>`<details${alt?' open':''}><summary>${esc(lig)}<span class="c">${ms.length} ${res?'sonuç':'maç'}</span></summary>${ms.map(m=>`<div class="mm"><span class="t">${res?'':esc(m.saat||'')}${m.gece?' gece':''}</span><span class="h">${esc(m.ev)}</span>${res?`<span class="s">${esc(m.skor||'–')}</span>`:`<span class="v">${m.dep?'–':''}</span>`}<span>${esc(m.dep||'')}</span></div>`).join('')}${src(ms[0].kaynak)}</details>`).join('');
+    return `<div><h3>${title}</h3>${body||`<div class="empty">${alt?'Bu ligde ':''}${res?'sonuç':'maç'} yok.</div>`}${!res&&L.length?'<p class="mnote">Saatler TSİ, '+(stamp('maclar')?esc(stamp('maclar'))+' itibarıyla':'bülten saatindeki bilgiye göre')+'.</p>':''}</div>`};
+  $('mac').innerHTML=block('Bugünün maçları',M.bugun,false)+block('Dünün sonuçları',M.dun,true);
+  $('mac').hidden=false;
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)setKonu(b.dataset.k)});
+$('subs').addEventListener('click',e=>{const b=e.target.closest('.sb');if(b){alt=b.dataset.a;renderNews()}});
+const setKoyu=on=>{document.documentElement.classList.toggle('koyu',on);$('koyu').checked=on;try{localStorage.setItem('koyu',on?'1':'0')}catch(_){}};
+{let on=false;try{on=localStorage.getItem('koyu')==='1'}catch(_){}setKoyu(on)}
+$('koyu').addEventListener('change',e=>setKoyu(e.target.checked));
+$('lsw').addEventListener('click',e=>{const b=e.target.closest('.sb');if(!b)return;liste=b.dataset.l==='benim'?'benim':'genel';try{localStorage.setItem('liste',liste)}catch(_){}renderSir()});
+const VIEWS=['piyasalar','takvim','bes','ekonomi','spor','teknoloji','sirketler'];
+function show(v){
+  if(!VIEWS.includes(v))v='piyasalar';
+  const sec=KONU[v]?'gundem':v;
+  for(const s of document.querySelectorAll('main>section'))s.classList.toggle('on',s.id===sec);
+  for(const a of document.querySelectorAll('nav a')){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+  if(KONU[v]){document.querySelector('#gundem h2').textContent=KONU[v];if(konu!==v)setKonu(v)}
+}
+document.querySelector('nav').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const v=a.getAttribute('href').slice(1);show(v);try{history.replaceState(null,'','#'+v)}catch(_){}window.scrollTo(0,0)});
+let v0='';try{v0=decodeURIComponent(location.hash.slice(1))}catch(_){}
+show(v0);
+render();
+
+const load=async p=>{try{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw 0;data=await r.json()}catch(e){data=null;$('meta').textContent='İlk bülten bekleniyor'}render()};
+(async()=>{
+  await load('data.json');
+  try{const r=await fetch('arsiv/index.json',{cache:'no-store'});if(r.ok){const L=(await r.json()).filter(t=>/^\d{4}-\d{2}-\d{2}$/.test(t)).sort().reverse();
+    $('arsiv').innerHTML='<option value="">Güncel bülten</option>'+L.map(t=>`<option value="${t}">${esc(new Date(t+'T12:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'short',year:'numeric'}))}</option>`).join('')}}catch(e){}
+  $('arsiv').addEventListener('change',e=>load(e.target.value?'arsiv/'+e.target.value+'.json':'data.json'));
+})();
+}
+</script>
+</body>
+</html>
