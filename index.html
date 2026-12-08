@@ -59,7 +59,8 @@ body>header{background:var(--head)}
 .top h1{margin:0;font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:700;letter-spacing:-.01em}
 .date{font-size:15px;color:var(--mute);margin-top:4px}
 select{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
-.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.4;max-width:62ch;margin:16px 0 20px;padding:0 max(5vw,16px);text-wrap:balance}
+.lw{padding:0 max(5vw,16px)}
+.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.4;max-width:62ch;margin:16px 0 20px;text-wrap:balance}
 .tape{border-top:1px solid var(--line);overflow:hidden;white-space:nowrap;font-size:14px}
 .tape-in{display:inline-flex;gap:32px;padding:11px 16px;animation:kay 45s linear infinite}
 .tape:hover .tape-in{animation-play-state:paused}
@@ -174,7 +175,7 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(
     <div class="ctl"><label class="sw"><input type="checkbox" id="koyu" role="switch" aria-label="Koyu tema"><span class="tr"></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></label>
     <select id="arsiv" aria-label="Geçmiş bültenler"><option value="">Güncel bülten</option></select></div>
   </div>
-  <p class="lead wrap" id="ozet"></p>
+  <div class="wrap lw"><p class="lead" id="ozet"></p></div>
   <div class="tape" aria-label="Piyasa şeridi"><div class="tape-in" id="tape"></div></div>
 </header>
 <nav class="scroll" aria-label="Bölümler">
