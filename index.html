@@ -60,6 +60,7 @@ body>header{background:var(--head)}
 .date{font-size:15px;color:var(--mute);margin-top:4px}
 select{min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
 .lw{padding:0 max(5vw,16px)}
+.top.wrap,.lw.wrap{max-width:calc(1180px + 2*max(5vw,16px))}
 .lead{font-size:clamp(19px,2.2vw,24px);line-height:1.4;max-width:62ch;margin:16px 0 20px;text-wrap:balance}
 .tape{border-top:1px solid var(--line);overflow:hidden;white-space:nowrap;font-size:14px}
 .tape-in{display:inline-flex;gap:32px;padding:11px 16px;animation:kay 45s linear infinite}
@@ -68,7 +69,7 @@ select{min-height:44px;border-radius:8px;border:1px solid var(--line);background
 .t-up{color:var(--up)}.t-down{color:var(--down)}.t-flat{color:var(--mute)}
 @keyframes kay{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.tape-in{animation:none;flex-wrap:wrap;white-space:normal}}
-nav.scroll{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);background:var(--head);border-bottom:1px solid var(--line)}
+nav.scroll{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px,calc((100% - 1180px)/2));background:var(--head);border-bottom:1px solid var(--line)}
 nav.scroll{position:sticky;top:0;z-index:5}
 nav a[aria-current="page"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--acc)}
 main>section:not(.on){display:none}
