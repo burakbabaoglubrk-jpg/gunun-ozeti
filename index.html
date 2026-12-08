@@ -4,7 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Günün Özeti</title>
-<meta name="claude:search" content="Kişisel günlük haber ve piyasa özeti sitesi. Sade siyah-beyaz bir finans gazetesi ön sayfası gibi: BIST 100, döviz, altın ve ABD endeksleri, ekonomi, spor ve teknoloji haberleri lig ve konu filtreleriyle, takip edilen şirketlerin KAP ve SEC gelişmeleri; her bilgi kaynak bağlantılı.">
+<meta name="description" content="Piyasalar, gündem, spor ve şirket haberleri: her gün güncel, her bilgi kaynaklı. Yatırım tavsiyesi değildir.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b9c8da">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Günün Özeti">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Günün Özeti">
+<meta property="og:title" content="Günün Özeti">
+<meta property="og:description" content="Piyasalar, gündem, spor ve şirket haberleri: her gün güncel, her bilgi kaynaklı. Yatırım tavsiyesi değildir.">
+<meta property="og:url" content="https://burakbabaoglubrk-jpg.github.io/gunun-ozeti/">
+<meta property="og:image" content="https://burakbabaoglubrk-jpg.github.io/gunun-ozeti/onizleme.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -305,7 +322,7 @@ function renderMac(){
 }
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)setKonu(b.dataset.k)});
 $('subs').addEventListener('click',e=>{const b=e.target.closest('.sb');if(b){alt=b.dataset.a;renderNews()}});
-const setKoyu=on=>{document.documentElement.classList.toggle('koyu',on);$('koyu').checked=on;try{localStorage.setItem('koyu',on?'1':'0')}catch(_){}};
+const setKoyu=on=>{document.documentElement.classList.toggle('koyu',on);{const m=document.querySelector('meta[name=theme-color]');if(m)m.content=on?'#121621':'#b9c8da'}$('koyu').checked=on;try{localStorage.setItem('koyu',on?'1':'0')}catch(_){}};
 {let on=false;try{on=localStorage.getItem('koyu')==='1'}catch(_){}setKoyu(on)}
 $('koyu').addEventListener('change',e=>setKoyu(e.target.checked));
 $('lsw').addEventListener('click',e=>{const b=e.target.closest('.sb');if(!b)return;liste=b.dataset.l==='benim'?'benim':'genel';try{localStorage.setItem('liste',liste)}catch(_){}renderSir()});
