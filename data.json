@@ -1,11 +1,11 @@
-{"tarih":"2026-12-09","guncelleme":"2026-12-09T02:20:00+03:00",
-"ozet":"BIST 100 endeksi 8 Aralık seansını yüzde 0,25 düşüşle 10.665,30 puandan tamamladı; dolar/TL saat 18.30 itibarıyla 51,05 seviyesindeydi.",
-"bolumler":{"piyasalar":"2026-12-09T02:20:00+03:00","gundem":"2026-12-09T02:20:00+03:00","sirketler":"2026-12-09T02:20:00+03:00","bes":"2026-12-08T10:15:00+03:00","takvim":"2026-12-08T10:15:00+03:00","maclar":"2026-12-09T01:15:00+03:00"},
+{"tarih":"2026-12-09","guncelleme":"2026-12-09T19:30:00+03:00",
+"ozet":"BIST 100 endeksi 9 Aralık seansını yüzde 1,38 yükselişle 10.812,17 puandan tamamladı; dolar/TL saat 18.30 itibarıyla 51,07 seviyesindeydi.",
+"bolumler":{"piyasalar":"2026-12-09T19:30:00+03:00","gundem":"2026-12-09T02:20:00+03:00","sirketler":"2026-12-09T02:20:00+03:00","bes":"2026-12-08T10:15:00+03:00","takvim":"2026-12-08T10:15:00+03:00","maclar":"2026-12-09T01:15:00+03:00"},
 "piyasalar":[
-{"grup":"tr","ad":"BIST 100","deger":"10.665,30","birim":"puan","degisim":-0.25,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134","zaman":"8 Ara kapanış"}},
-{"grup":"tr","ad":"USD/TRY","deger":"51,05","birim":"TL","degisim":0.07,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-8-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797071","zaman":"8 Ara 18:30"}},
-{"grup":"tr","ad":"EUR/TRY","deger":"55,42","birim":"TL","degisim":-0.14,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-8-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797071","zaman":"8 Ara 18:30"}},
-{"grup":"tr","ad":"Gram altın","deger":"6.200,55","birim":"TL","degisim":0,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-8-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797071","zaman":"8 Ara 18:30"}},
+{"grup":"tr","ad":"BIST 100","deger":"10.812,17","birim":"puan","degisim":1.38,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
+{"grup":"tr","ad":"USD/TRY","deger":"51,07","birim":"TL","degisim":0.04,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
+{"grup":"tr","ad":"EUR/TRY","deger":"55,65","birim":"TL","degisim":0.27,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
+{"grup":"tr","ad":"Gram altın","deger":"6.254,76","birim":"TL","degisim":1.30,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
 {"grup":"tr","ad":"Ons altın","deger":"3.774","birim":"$","degisim":-0.16,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-8-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797071","zaman":"8 Ara 18:30"}},
 {"grup":"us","ad":"S&P 500","deger":"7.257,08","birim":"puan","degisim":0.48,"kaynak":{"ad":"CNBC","url":"https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html","zaman":"8 Ara kapanış"}},
 {"grup":"us","ad":"Nasdaq","deger":"24.026,10","birim":"puan","degisim":0.84,"kaynak":{"ad":"CNBC","url":"https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html","zaman":"8 Ara kapanış"}},
@@ -22,10 +22,9 @@
 {"grup":"faiz","ad":"Dolar endeksi (DXY)","deger":"104,69","birim":"puan","degisim":0.04,"kaynak":{"ad":"Reuters / Korea Times","url":"https://www.koreatimes.co.kr/world/20261209/us-dollar-holds-near-21-month-high-as-markets-await-fed-decision","zaman":"8 Ara 20:16"}}
 ],
 "piyasa_notlari":[
-{"metin":"BIST 100 günü yüzde 0,25 kayıpla kapattı; bankacılık endeksi yüzde 0,31, holding endeksi yüzde 0,78 gerilerken en çok kazandıran sektör yüzde 1,84 ile bilişim oldu.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134","zaman":"8 Ara"}},
-{"metin":"Endeks gün içinde 10.574,67 puana inerek 14 Kasım 2025'ten bu yana en düşük seviyesini gördü, öğleden sonra kayıplarının büyük bölümünü geri aldı.","kaynak":{"ad":"CNBC-e","url":"https://www.cnbce.com/borsa/borsa-gunu-dususle-tamamladi-8-aralik-2026-h43519","zaman":"8 Ara 18:15"}},
-{"metin":"Brent petrol, 2027'de arz fazlası beklentisiyle Asya işlemlerinde 89,34 dolara kadar geriledi, Hürmüz Boğazı kaynaklı riskler sürerken gün içinde kayıplarının bir kısmını geri aldı.","kaynak":{"ad":"JournalArta","url":"https://journalarta.com/en/2026/12/08/brent-crude-steady-89-barrel-oil-glut-fears-december-8/","zaman":"8 Ara 14:59"}},
-{"metin":"ABD borsaları 8 Aralık'ta yazılım bağlantılı teknoloji hisselerindeki yükselişle artıda kapandı; Microsoft yüzde 4 değer kazandı ve Dow Jones üç günlük düşüş serisini sonlandırdı.","kaynak":{"ad":"CNBC","url":"https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html","zaman":"8 Ara kapanış"}}
+{"metin":"BIST 100 günü yüzde 1,38 yükselişle 10.812,17 puandan tamamladı; gün içinde 10.622,10 ile 10.832,24 puan arasında işlem gördü.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
+{"metin":"Dolar/TL yüzde 0,04 artışla 51,07, euro/TL yüzde 0,27 artışla 55,65 seviyesine çıktı.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
+{"metin":"Kapalıçarşı'da gram altın yüzde 1,30 artışla 6.254,76 liraya yükseldi; Brent petrol saat 18.30 itibarıyla 91,09 dolardı.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}}
 ],
 "gundem":[
 {"konu":"ekonomi","bolge":"Türkiye","alt":"Borsa","baslik":"Borsa günü düşüşle tamamladı","ozet":"BIST 100 yüzde 0,25 kayıpla 10.665,30 puandan kapandı; işlem hacmi 84 milyar lira oldu.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134","zaman":"8 Ara"}},
