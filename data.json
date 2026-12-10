@@ -1,13 +1,13 @@
-{"tarih":"2026-12-11","guncelleme":"2026-12-11T00:55:00+03:00","ozet":"BIST 100, 9 Aralık seansını yüzde 1,38 yükselişle 10.812,17 puandan tamamladı.",
-"bolumler":{"piyasalar":"2026-12-11T00:55:00+03:00","gundem":"2026-12-09T10:20:00+03:00","sirketler":"2026-12-09T10:20:00+03:00","bes":"2026-12-09T10:20:00+03:00","takvim":"2026-12-09T10:20:00+03:00","maclar":"2026-12-09T10:20:00+03:00"},
+{"tarih":"2026-12-11","guncelleme":"2026-12-11T01:10:00+03:00","ozet":"BIST 100, 9 Aralık seansını yüzde 1,38 yükselişle 10.812,17 puandan tamamladı.",
+"bolumler":{"piyasalar":"2026-12-11T01:10:00+03:00","gundem":"2026-12-09T10:20:00+03:00","sirketler":"2026-12-09T10:20:00+03:00","bes":"2026-12-09T10:20:00+03:00","takvim":"2026-12-09T10:20:00+03:00","maclar":"2026-12-11T01:10:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"10.812,17","birim":"puan","degisim":1.38,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,07","birim":"TL","degisim":0.04,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
 {"grup":"tr","ad":"EUR/TRY","deger":"55,65","birim":"TL","degisim":0.27,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
 {"grup":"tr","ad":"Gram altın","deger":"6.254,76","birim":"TL","degisim":1.30,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-9-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797162","zaman":"9 Ara 18:30"}},
-{"grup":"us","ad":"S&P 500","deger":"7.257,99","birim":"puan","degisim":null,"fark":"yatay","kaynak":{"ad":"Investing.com","url":"https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119","zaman":"9 Ara kapanış"}},
-{"grup":"us","ad":"Nasdaq","deger":"24.063,38","birim":"puan","degisim":0.2,"kaynak":{"ad":"Investing.com","url":"https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119","zaman":"9 Ara kapanış"}},
-{"grup":"us","ad":"Dow Jones","deger":"50.734,94","birim":"puan","degisim":null,"fark":"yatay","kaynak":{"ad":"Investing.com","url":"https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119","zaman":"9 Ara kapanış"}},
+{"grup":"us","ad":"S&P 500","deger":"7.046,57","birim":"puan","degisim":-2.9,"kaynak":{"ad":"AP","url":"https://krmg.com/2026/12/10/how-major-us-stock-indexes-fared-thursday-12-10-2026/","zaman":"10 Ara kapanış"}},
+{"grup":"us","ad":"Nasdaq","deger":"23.334,34","birim":"puan","degisim":-3.0,"kaynak":{"ad":"AP","url":"https://krmg.com/2026/12/10/how-major-us-stock-indexes-fared-thursday-12-10-2026/","zaman":"10 Ara kapanış"}},
+{"grup":"us","ad":"Dow Jones","deger":"49.148,59","birim":"puan","degisim":-3.1,"kaynak":{"ad":"AP","url":"https://krmg.com/2026/12/10/how-major-us-stock-indexes-fared-thursday-12-10-2026/","zaman":"10 Ara kapanış"}},
 {"grup":"dunya","ad":"DAX","deger":"25.799,36","birim":"puan","degisim":-0.45,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203","zaman":"7 Ara"}},
 {"grup":"dunya","ad":"FTSE 100","deger":"10.976,93","birim":"puan","degisim":0.01,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203","zaman":"7 Ara"}},
 {"grup":"emtia","ad":"Brent petrol","deger":"89,52","birim":"$","degisim":-2.31,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203","zaman":"7 Ara 21:25 GMT"}},
@@ -16,9 +16,10 @@
 {"grup":"kripto","ad":"Ethereum","deger":"1.449,04","birim":"$","degisim":1.24,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203","zaman":"7 Ara 21:25 GMT"}}
 ],
 "piyasa_notlari":[
-{"metin":"Fed, politika faizini 25 baz puan artırarak yüzde 4,00-4,25 aralığına çıkardı; karar 12-0 oy birliğiyle alındı.","kaynak":{"ad":"Investing.com","url":"https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119","zaman":"9 Ara kapanış"}},
-{"metin":"Fed'in medyan projeksiyonu 2027 sonu faizini yüzde 4,6 olarak gösterdi; 18 katılımcıdan 17'si en az iki artış öngördü.","kaynak":{"ad":"Investing.com","url":"https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119","zaman":"9 Ara kapanış"}},
-{"metin":"Karar sonrası Nasdaq gün içinde yüzde 1,5'e kadar gerilese de endeksler günü yatay kapattı; Nasdaq yüzde 0,2 yükseldi. Nvidia hisseleri yüzde 2,4 artışla tamamladı.","kaynak":{"ad":"Investing.com","url":"https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119","zaman":"9 Ara kapanış"}}
+{"metin":"Dow Jones 1.586,58 puan (yüzde 3,13) düşüşle 49.148,59'da, S&P 500 yüzde 2,91 ve Nasdaq yüzde 3,03 düşüşle kapandı.","kaynak":{"ad":"CNBC","url":"https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html","zaman":"10 Ara kapanış"}},
+{"metin":"Yapay zeka finansman kaygıları öne çıktı: Nscale, Anthropic ile bağlantılı Batı Virjinya veri merkezi projesini finansman sağlamak için durdurdu; CoreWeave yüzde 6 düştü.","kaynak":{"ad":"CNBC","url":"https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html","zaman":"10 Ara kapanış"}},
+{"metin":"Nvidia yüzde 5'ten fazla gerileyerek 2026'daki en düşük seviyesine yaklaştı; AMD ve Intel yaklaşık yüzde 7 düştü.","kaynak":{"ad":"CNBC","url":"https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html","zaman":"10 Ara kapanış"}},
+{"metin":"Fed'in bir gün önceki faiz artışı ve 2027'de olası iki artış sinyali sonrası banka hisseleri baskı gördü; Invesco KBW Bank ETF yüzde 3 geriledi, VIX 26'nın üzerine çıktı.","kaynak":{"ad":"CNBC","url":"https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html","zaman":"10 Ara kapanış"}}
 ],
 "gundem":[
 {"konu":"ekonomi","bolge":"Dünya","alt":"Küresel piyasalar","baslik":"Wall Street Tesla-SpaceX ve Nvidia haberleriyle geriledi","ozet":"Dow Jones yüzde 0,75, S&P 500 yüzde 1,20, Nasdaq yüzde 1,69 düştü. VIX yüzde 9,09 artışla 23,64'e çıktı.","kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203","zaman":"8 Ara"}},
@@ -48,4 +49,14 @@
 {"baslik":"OECD küresel büyüme tahminini yüzde 3,2'ye yükseltti","ozet":"Türkiye için 2026 büyüme tahmini yüzde 2,7'de korundu; enflasyon tahmini 2026 için yüzde 31,2.","kaynak":{"ad":"Foreks","url":"https://www.foreks.com/haber/detay/6b1632c402cc4f6e7349dc39/FRKS/tr/gune-bakis-one-cikan-haber-basliklari-07-12-26/","zaman":"7 Ara 07:15"}}
 ],
 "takvim":{"ekonomi":[],"sirket":[]},
-"maclar":{"bugun":[],"dun":[]}}
+"maclar":{"bugun":[],"dun":[
+{"lig":"Avrupa Ligi","saat":"","ev":"AZ Alkmaar","dep":"Sturm Graz","skor":"1-0","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Olimpik Marsilya","dep":"Celta Vigo","skor":"1-1","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Rennes","dep":"Dinamo Zagreb","skor":"2-1","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Anderlecht","dep":"Hoffenheim","skor":"1-4","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Celje","dep":"Olympiakos","skor":"1-1","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Jagiellonia","dep":"Crystal Palace","skor":"2-2","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Omonia","dep":"Celtic","skor":"2-3","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Hapoel Beer-Sheva","dep":"Juventus","skor":"1-5","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}},
+{"lig":"Avrupa Ligi","saat":"","ev":"Ararat-Armenia","dep":"NEC Nijmegen","skor":"2-3","kaynak":{"ad":"Fotomaç","url":"https://www.fotomac.com.tr/konferans-ligi/2026/12/10/uefa-avrupa-liginde-toplu-sonuclar","zaman":"10 Ara 23:45"}}
+]}}
