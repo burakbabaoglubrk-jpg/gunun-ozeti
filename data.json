@@ -1,5 +1,5 @@
-{"tarih":"2026-12-12","guncelleme":"2026-12-12T02:30:00+03:00","ozet":"ABD endeksleri 10 Aralık 2026'da yaklaşık yüzde 3 değer kaybetti; satışta Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka yatırımlarının finansmanına dair endişeler öne çıktı.",
-"bolumler":{"piyasalar":"2026-12-11T10:35:00+03:00","gundem":"2026-12-11T10:35:00+03:00","sirketler":"2026-12-11T10:35:00+03:00","bes":"2026-12-11T10:35:00+03:00","takvim":"2026-12-11T10:35:00+03:00","maclar":"2026-12-11T10:35:00+03:00"},
+{"tarih":"2026-12-12","guncelleme":"2026-12-12T19:30:00+03:00","ozet":"ABD endeksleri 10 Aralık 2026'da yaklaşık yüzde 3 değer kaybetti; satışta Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka yatırımlarının finansmanına dair endişeler öne çıktı.",
+"bolumler":{"piyasalar":"2026-12-11T10:35:00+03:00","gundem":"2026-12-11T10:35:00+03:00","sirketler":"2026-12-11T10:35:00+03:00","bes":"2026-12-11T10:35:00+03:00","takvim":"2026-12-11T10:35:00+03:00","maclar":"2026-12-12T19:30:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"10.775,95","birim":"puan","degisim":-0.59,"kaynak":{"ad":"Anadolu Ajansı","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4156052","zaman":"11 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,21","birim":"TL","degisim":0.14,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}},
@@ -91,7 +91,9 @@
 {"tarih":"2026-12-17","saat":"16:30","ulke":"ABD","olay":"İthalat ve İhracat Fiyat Endeksleri (kasım)","beklenti":"","onceki":"","kaynak":{"ad":"BLS","url":"https://www.bls.gov/schedule/news_release/","zaman":""}},
 {"tarih":"2026-12-17","saat":"16:30","ulke":"ABD","olay":"Yeni Konut İnşaatı: izinler ve konut başlangıçları (kasım)","beklenti":"","onceki":"","kaynak":{"ad":"ABD Sayım Bürosu","url":"https://www.census.gov/economic-indicators/calendar-listview-2026.html","zaman":""}}
 ],"sirket":[]},
-"maclar":{"bugun":[],
+"maclar":{"bugun":[
+{"lig":"Süper Lig","saat":"19:00","ev":"Eyüpspor","dep":"Galatasaray","skor":"","kaynak":{"ad":"Anadolu Ajansı","url":"https://www.aa.com.tr/tr/spor/galatasaray-super-ligde-eyupspor-ile-karsilasacak/4155316","zaman":"11 Ara"}}
+],
 "dun":[
 {"lig":"Avrupa Ligi","saat":"","ev":"AZ Alkmaar","dep":"Sturm Graz","skor":"1-0","kaynak":{"ad":"Anadolu Ajansı","url":"https://www.aa.com.tr/tr/spor/uefa-avrupa-liginin-6-haftasinda-9-mac-sona-erdi/4155090","zaman":"10 Ara"}},
 {"lig":"Avrupa Ligi","saat":"","ev":"Olympique Marsilya","dep":"Celta Vigo","skor":"1-1","kaynak":{"ad":"Anadolu Ajansı","url":"https://www.aa.com.tr/tr/spor/uefa-avrupa-liginin-6-haftasinda-9-mac-sona-erdi/4155090","zaman":"10 Ara"}},
