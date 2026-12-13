@@ -1,7 +1,7 @@
 {
-"tarih":"2026-12-13","guncelleme":"2026-12-13T10:05:00+03:00",
+"tarih":"2026-12-13","guncelleme":"2026-12-13T19:30:00+03:00",
 "ozet":"BIST 100 endeksi 11 Aralık Cuma günü yüzde 0,59 düşüşle 10.775,95 puandan günü tamamladı; ABD'de Nasdaq aynı seansta yüzde 1,1 yükseldi.",
-"bolumler":{"piyasalar":"2026-12-13T10:05:00+03:00","gundem":"2026-12-13T10:05:00+03:00","sirketler":"2026-12-13T10:05:00+03:00","bes":"2026-12-13T10:05:00+03:00","takvim":"2026-12-13T10:05:00+03:00","maclar":"2026-12-13T10:05:00+03:00"},
+"bolumler":{"piyasalar":"2026-12-13T10:05:00+03:00","gundem":"2026-12-13T10:05:00+03:00","sirketler":"2026-12-13T10:05:00+03:00","bes":"2026-12-13T10:05:00+03:00","takvim":"2026-12-13T10:05:00+03:00","maclar":"2026-12-13T19:30:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"10.775,95","birim":"puan","degisim":-0.59,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,21","birim":"TL","degisim":0.14,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}},
@@ -88,8 +88,8 @@
 "maclar":{
 "bugun":[
 {"lig":"Süper Lig","saat":"13:30","ev":"Kocaelispor","dep":"Gençlerbirliği","skor":"","kaynak":{"ad":"Timeturk / İHA","url":"https://www.timeturk.com/bugun-hangi-maclar-var-10-11-12-13-14-aralik-maclari-trendyol-super-ligde-15-hafta-programi","zaman":"10 Ara"}},
-{"lig":"Süper Lig","saat":"16:00","ev":"Çaykur Rizespor","dep":"Başakşehir","skor":"","kaynak":{"ad":"Timeturk / İHA","url":"https://www.timeturk.com/bugun-hangi-maclar-var-10-11-12-13-14-aralik-maclari-trendyol-super-ligde-15-hafta-programi","zaman":"10 Ara"}},
-{"lig":"Süper Lig","saat":"16:00","ev":"Göztepe","dep":"Konyaspor","skor":"","kaynak":{"ad":"Timeturk / İHA","url":"https://www.timeturk.com/bugun-hangi-maclar-var-10-11-12-13-14-aralik-maclari-trendyol-super-ligde-15-hafta-programi","zaman":"10 Ara"}},
+{"lig":"Süper Lig","saat":"16:00","ev":"Çaykur Rizespor","dep":"Başakşehir","skor":"2-0","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/caykur-rizespor-basaksehiri-2-0-yendi/4157476","zaman":"13 Ara"}},
+{"lig":"Süper Lig","saat":"16:00","ev":"Göztepe","dep":"Konyaspor","skor":"3-1","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/goztepe-sahasindan-galibiyetle-ayrildi/4157474","zaman":"13 Ara"}},
 {"lig":"Süper Lig","saat":"19:00","ev":"Fenerbahçe","dep":"Trabzonspor","skor":"","kaynak":{"ad":"Timeturk / İHA","url":"https://www.timeturk.com/bugun-hangi-maclar-var-10-11-12-13-14-aralik-maclari-trendyol-super-ligde-15-hafta-programi","zaman":"10 Ara"}}
 ],
 "dun":[]
