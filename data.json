@@ -1,22 +1,20 @@
 {
-"tarih":"2026-12-13","guncelleme":"2026-12-13T19:30:00+03:00",
-"ozet":"BIST 100 endeksi 11 Aralık Cuma günü yüzde 0,59 düşüşle 10.775,95 puandan günü tamamladı; ABD'de Nasdaq aynı seansta yüzde 1,1 yükseldi.",
-"bolumler":{"piyasalar":"2026-12-13T10:05:00+03:00","gundem":"2026-12-13T10:05:00+03:00","sirketler":"2026-12-13T10:05:00+03:00","bes":"2026-12-13T10:05:00+03:00","takvim":"2026-12-13T10:05:00+03:00","maclar":"2026-12-13T19:30:00+03:00"},
+"tarih":"2026-12-26","guncelleme":"2026-12-26T01:40:00+03:00",
+"ozet":"ABD'de S&P 500, 24 Aralık Perşembe seansını yüzde 0,7 yükselişle 7.430,93 puandan tamamladı; piyasalar 25 Aralık'ta Noel nedeniyle kapalıydı.",
+"bolumler":{"piyasalar":"2026-12-26T01:40:00+03:00","gundem":"2026-12-13T10:05:00+03:00","sirketler":"2026-12-13T10:05:00+03:00","bes":"2026-12-13T10:05:00+03:00","takvim":"2026-12-13T10:05:00+03:00","maclar":"2026-12-26T01:40:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"10.775,95","birim":"puan","degisim":-0.59,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,21","birim":"TL","degisim":0.14,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}},
 {"grup":"tr","ad":"Gram altın","deger":"6.076,90","birim":"TL","degisim":0.16,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}},
-{"grup":"us","ad":"S&P 500","deger":"7.066,17","birim":"puan","degisim":0.3,"kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/","zaman":"11 Ara kapanış"}},
-{"grup":"us","ad":"Nasdaq","deger":"23.587,96","birim":"puan","degisim":1.1,"kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/","zaman":"11 Ara kapanış"}},
-{"grup":"us","ad":"Dow Jones","deger":"48.993,88","birim":"puan","degisim":-0.3,"kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/","zaman":"11 Ara kapanış"}},
+{"grup":"us","ad":"S&P 500","deger":"7.430,93","birim":"puan","degisim":0.7,"kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/","zaman":"24 Ara kapanış"}},
+{"grup":"us","ad":"Nasdaq","deger":"25.187,15","birim":"puan","degisim":0.6,"kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/","zaman":"24 Ara kapanış"}},
+{"grup":"us","ad":"Dow Jones","deger":"50.539,15","birim":"puan","degisim":0.9,"kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/","zaman":"24 Ara kapanış"}},
 {"grup":"emtia","ad":"Brent petrol","deger":"84,24","birim":"$","degisim":null,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}},
 {"grup":"kripto","ad":"Bitcoin","deger":"46.180","birim":"$","degisim":null,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}},
 {"grup":"kripto","ad":"Ethereum","deger":"1.427,03","birim":"$","degisim":null,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}}
 ],
 "piyasa_notlari":[
-{"metin":"Borsa İstanbul 11 Aralık'ta düşüşle tamamlandı; kimya-petrol-plastik, inşaat ve sigorta hisseleri en çok düşen sektörler arasında yer aldı, ulaştırma ve banka endeksleri ise yükseldi.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-11-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797497","zaman":"11 Ara 18:30"}},
-{"metin":"ABD endeksleri bir önceki gün yüzde 2,9 düşen S&P 500'ün ardından toparlandı; Brent'in yüzde 6 gerilemesi havayolu hisselerini yukarı taşıdı, Hazine tahvil faizleri geriledi.","kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/","zaman":"11 Ara kapanış"}},
-{"metin":"Brent petrol, Orta Doğu'da tankerlere yönelik saldırılara rağmen yapay zekayla ilgili hisse satışı ve sıkı Fed politikası beklentisiyle Ağustos'tan bu yana en düşük seviyeye indi.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/petrol-haftayi-dususle-kapatmaya-hazirlaniyor-3797393","zaman":"11 Ara 13:52"}}
+{"metin":"ABD endeksleri 24 Aralık'ta yükselişle kapandı; petrol fiyatlarındaki gerilemenin ardından Hazine tahvil faizleri nispeten sabit kaldı, işlemler dünya genelinde sakin seyretti ve piyasalar Cuma günü Noel nedeniyle kapalıydı.","kaynak":{"ad":"AP / La Nación","url":"https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/","zaman":"24 Ara kapanış"}}
 ],
 "gundem":[
 {"konu":"ekonomi","bolge":"Türkiye","alt":"Merkez Bankası","baslik":"TCMB politika faizini yüzde 36'da sabit tuttu","ozet":"Merkez Bankası bir hafta vadeli repo ihale faizini yüzde 36'da bıraktı; gecelik borç verme faizi yüzde 39, borçlanma faizi yüzde 34,5 oldu. AA Finans anketinde 20 ekonomistten 19'u sabit faiz beklemişti.","kaynak":{"ad":"NTV","url":"https://www.ntv.com.tr/ntvpara/merkez-bankasi-yilin-son-faiz-kararini-acikladi-1754874","zaman":"10 Ara 14:00"}},
@@ -87,10 +85,13 @@
 },
 "maclar":{
 "bugun":[
-{"lig":"Süper Lig","saat":"13:30","ev":"Kocaelispor","dep":"Gençlerbirliği","skor":"","kaynak":{"ad":"Timeturk / İHA","url":"https://www.timeturk.com/bugun-hangi-maclar-var-10-11-12-13-14-aralik-maclari-trendyol-super-ligde-15-hafta-programi","zaman":"10 Ara"}},
-{"lig":"Süper Lig","saat":"16:00","ev":"Çaykur Rizespor","dep":"Başakşehir","skor":"2-0","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/caykur-rizespor-basaksehiri-2-0-yendi/4157476","zaman":"13 Ara"}},
-{"lig":"Süper Lig","saat":"16:00","ev":"Göztepe","dep":"Konyaspor","skor":"3-1","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/goztepe-sahasindan-galibiyetle-ayrildi/4157474","zaman":"13 Ara"}},
-{"lig":"Süper Lig","saat":"19:00","ev":"Fenerbahçe","dep":"Trabzonspor","skor":"","kaynak":{"ad":"Timeturk / İHA","url":"https://www.timeturk.com/bugun-hangi-maclar-var-10-11-12-13-14-aralik-maclari-trendyol-super-ligde-15-hafta-programi","zaman":"10 Ara"}}
+{"lig":"Premier Lig","saat":"15:30","ev":"Aston Villa","dep":"Leeds United","skor":"","kaynak":{"ad":"Premier League","url":"https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/","zaman":"10 Eyl"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Everton","dep":"Sunderland","skor":"","kaynak":{"ad":"Premier League","url":"https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/","zaman":"10 Eyl"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Fulham","dep":"Brighton","skor":"","kaynak":{"ad":"Premier League","url":"https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/","zaman":"10 Eyl"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Ipswich Town","dep":"Brentford","skor":"","kaynak":{"ad":"Premier League","url":"https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/","zaman":"10 Eyl"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Tottenham","dep":"Bournemouth","skor":"","kaynak":{"ad":"Premier League","url":"https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/","zaman":"10 Eyl"}},
+{"lig":"Premier Lig","saat":"20:30","ev":"Hull City","dep":"Liverpool","skor":"","kaynak":{"ad":"Premier League","url":"https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/","zaman":"10 Eyl"}},
+{"lig":"Premier Lig","saat":"23:00","ev":"Newcastle United","dep":"Manchester City","skor":"","kaynak":{"ad":"Premier League","url":"https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/","zaman":"10 Eyl"}}
 ],
 "dun":[]
 }
