@@ -1,7 +1,7 @@
 {
-"tarih":"2026-12-26","guncelleme":"2026-12-26T18:45:00+03:00",
+"tarih":"2026-12-27","guncelleme":"2026-12-27T01:10:00+03:00",
 "ozet":"Borsa İstanbul'da BIST 100, 24 Aralık'ta yüzde 1,32 yükselişle 11.094,44 puandan tamamladı; ABD'de S&P 500 aynı gün yüzde 0,7 yükselişle 7.430,93 puandan kapandı.",
-"bolumler":{"piyasalar":"2026-12-26T18:45:00+03:00","gundem":"2026-12-26T18:45:00+03:00","sirketler":"2026-12-13T10:05:00+03:00","bes":"2026-12-13T10:05:00+03:00","takvim":"2026-12-13T10:05:00+03:00","maclar":"2026-12-26T18:45:00+03:00"},
+"bolumler":{"piyasalar":"2026-12-26T18:45:00+03:00","gundem":"2026-12-26T18:45:00+03:00","sirketler":"2026-12-13T10:05:00+03:00","bes":"2026-12-13T10:05:00+03:00","takvim":"2026-12-13T10:05:00+03:00","maclar":"2026-12-27T01:10:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"11.094,44","birim":"puan","degisim":1.32,"kaynak":{"ad":"AA","url":"https://aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212","zaman":"24 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,63","birim":"TL","degisim":0.16,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757","zaman":"24 Ara 18:30"}},
@@ -96,14 +96,13 @@
 },
 "maclar":{
 "bugun":[
-{"lig":"Premier Lig","saat":"15:30","ev":"Aston Villa","dep":"Leeds United","skor":"2-0","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"18:00","ev":"Everton","dep":"Sunderland","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"18:00","ev":"Fulham","dep":"Brighton","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"18:00","ev":"Ipswich Town","dep":"Brentford","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"18:00","ev":"Tottenham","dep":"Bournemouth","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"20:30","ev":"Hull City","dep":"Liverpool","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"23:00","ev":"Newcastle United","dep":"Manchester City","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}}
+{"lig":"Premier Lig","saat":"17:00","ev":"Coventry City","dep":"Chelsea","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
+{"lig":"Premier Lig","saat":"19:30","ev":"Manchester United","dep":"Nottingham Forest","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
+{"lig":"Premier Lig","saat":"22:00","ev":"Crystal Palace","dep":"Arsenal","skor":"","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}}
 ],
-"dun":[]
+"dun":[
+{"lig":"Premier Lig","saat":"","ev":"Hull City","dep":"Liverpool","skor":"1-1","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Newcastle United","dep":"Manchester City","skor":"1-2","kaynak":{"ad":"Dongqiudi","url":"https://m.dongqiudi.com/en/boxing-day-2026","zaman":"26 Ara"}}
+]
 }
 }
