@@ -1,7 +1,7 @@
 {
-"tarih":"2026-12-27","guncelleme":"2026-12-27T18:35:00+03:00",
+"tarih":"2026-12-28","guncelleme":"2026-12-28T01:10:00+03:00",
 "ozet":"Borsa İstanbul'da BIST 100 endeksi 25 Aralık'ta yüzde 0,19 değer kaybederek 11.073,51 puandan kapandı; ABD'de S&P 500 24 Aralık'ta yüzde 0,71 yükselişle 7.430,93'e ulaştı.",
-"bolumler":{"piyasalar":"2026-12-27T10:20:00+03:00","gundem":"2026-12-27T10:20:00+03:00","sirketler":"2026-12-27T10:20:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-27T10:20:00+03:00"},
+"bolumler":{"piyasalar":"2026-12-27T10:20:00+03:00","gundem":"2026-12-27T10:20:00+03:00","sirketler":"2026-12-27T10:20:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-28T01:10:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"11.073,51","birim":"puan","degisim":-0.19,"kaynak":{"ad":"AA","url":"https://aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183","zaman":"25 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,63","birim":"TL","degisim":0.16,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757","zaman":"24 Ara 18:30"}},
@@ -73,13 +73,15 @@
 {"baslik":"Coinbase'de yazılım hatası nedeniyle şirket nakdinin bir kısmı ele geçirildi","ozet":"Şirket, müşteri fonlarının etkilenmediğini ve hatanın giderildiğini bildirdi.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129","zaman":"27 Ara"}}
 ],
 "takvim":{"ekonomi":[],"sirket":[]},
-"maclar":{"bugun":[],
+"maclar":{"bugun":[
+{"lig":"NBA","saat":"","ev":"Toronto Raptors","dep":"New Orleans Pelicans","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}},
+{"lig":"NBA","saat":"","ev":"Boston Celtics","dep":"Cleveland Cavaliers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}},
+{"lig":"NBA","saat":"","ev":"Phoenix Suns","dep":"Golden State Warriors","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}},
+{"lig":"NBA","saat":"","ev":"Denver Nuggets","dep":"Minnesota Timberwolves","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}}],
 "dun":[
-{"lig":"Premier Lig","saat":"","ev":"Aston Villa","dep":"Leeds","skor":"2-0","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"","ev":"Everton","dep":"Sunderland","skor":"0-2","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"","ev":"Fulham","dep":"Brighton","skor":"0-4","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"","ev":"Newcastle","dep":"Manchester City","skor":"1-2","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard","zaman":"26 Ara"}},
-{"lig":"Premier Lig","saat":"","ev":"Tottenham","dep":"Bournemouth","skor":"1-0","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard","zaman":"26 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Coventry City","dep":"Chelsea","skor":"1-3","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261227","zaman":"27 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Crystal Palace","dep":"Arsenal","skor":"1-1","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261227","zaman":"27 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Manchester United","dep":"Nottingham Forest","skor":"2-0","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261227","zaman":"27 Ara"}},
 {"lig":"NBA","saat":"","ev":"Washington Wizards","dep":"Portland Trail Blazers","skor":"123-113","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
 {"lig":"NBA","saat":"","ev":"Atlanta Hawks","dep":"Charlotte Hornets","skor":"107-111","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
 {"lig":"NBA","saat":"","ev":"Utah Jazz","dep":"Indiana Pacers","skor":"114-118","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
