@@ -1,7 +1,7 @@
 {
-"tarih":"2026-12-28","guncelleme":"2026-12-28T18:45:00+03:00",
+"tarih":"2026-12-29","guncelleme":"2026-12-29T01:15:00+03:00",
 "ozet":"Bitcoin, ABD'nin Küba'ya yönelik saldırısı ve jeopolitik risklerle 28 Aralık'ta yüzde 4 düşüşle 47.600 dolar bandına geriledi; BIST 100 için bu akşam tarihli kapanış haberi bulunamadığından önceki kapanış değerleri korundu.",
-"bolumler":{"piyasalar":"2026-12-28T18:45:00+03:00","gundem":"2026-12-28T18:45:00+03:00","sirketler":"2026-12-28T18:45:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-28T01:10:00+03:00"},
+"bolumler":{"piyasalar":"2026-12-29T01:15:00+03:00","gundem":"2026-12-28T18:45:00+03:00","sirketler":"2026-12-28T18:45:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-29T01:15:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"11.073,51","birim":"puan","degisim":-0.19,"kaynak":{"ad":"AA","url":"https://aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183","zaman":"25 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,63","birim":"TL","degisim":0.16,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757","zaman":"24 Ara 18:30"}},
@@ -16,7 +16,8 @@
 {"grup":"emtia","ad":"Gümüş (ons)","deger":"42,57","birim":"$","degisim":1.11,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara"}},
 {"grup":"kripto","ad":"Bitcoin","deger":"47.600","birim":"$","degisim":-4,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/bitcoin-fiyati-50-bin-dolarda-tutunamadi-3799067","zaman":"28 Ara 16:59"}},
 {"grup":"kripto","ad":"Ethereum","deger":"1.554,70","birim":"$","degisim":-1.71,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara"}},
-{"grup":"faiz","ad":"ABD 10 yıllık","deger":"5,02","birim":"%","degisim":null,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/global-markets-pause-for-christmas-as-asian-equities-slip-on-us-chip-controls/4170650","zaman":"25 Ara"}}
+{"grup":"faiz","ad":"ABD 10 yıllık","deger":"5,02","birim":"%","degisim":null,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/global-markets-open-final-week-of-2026-mostly-lower-as-us-chip-bill-becomes-law-fueling-tensions-with-china/4173227","zaman":"28 Ara"}},
+{"grup":"faiz","ad":"Dolar endeksi (DXY)","deger":"106,3","birim":"puan","degisim":0.2,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/global-markets-open-final-week-of-2026-mostly-lower-as-us-chip-bill-becomes-law-fueling-tensions-with-china/4173227","zaman":"28 Ara"}}
 ],
 "gundem":[
 {"konu":"ekonomi","bolge":"Türkiye","alt":"Enflasyon","baslik":"Ekonomik güven endeksi Eylül 2024'ten bu yana en düşük seviyede","ozet":"TÜİK verilerine göre Aralık'ta ekonomik güven endeksi yüzde 2,6 azalarak 95,9 oldu; Kasım'daki değer 98,4'tü. Tüketici güveni 85,6, reel kesim güveni 97,5 olarak açıklandı.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/ekonomik-guven-2-yilin-en-dusuk-seviyesinde-3799019","zaman":"28 Ara 10:04"}},
@@ -67,9 +68,8 @@
 {"borsa":"dunya","kod":"COIN","ad":"Coinbase","gelismeler":[{"tur":"Haber","metin":"Coinbase, bir yazılım hatasından yararlanan kişilerin şirket nakdinin küçük bir kısmını ele geçirdiğini, müşteri fonlarının etkilenmediğini bildirdi.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129","zaman":"27 Ara"}},{"tur":"Haber","metin":"Bloomberg'e göre 25 Aralık'taki bir para yatırma hatasıyla kurumsal nakit küçük bir miktarda çalındı; hata giderildi ve fonların geri alınması için çalışılıyor.","kaynak":{"ad":"Bloomberg (Yahoo Finance)","url":"https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html","zaman":"27 Ara 00:42"}}]}
 ],
 "piyasa_notlari":[
-{"metin":"28 Aralık sabahı küresel piyasalar, Trump'ın Çin'e yönelik çip ihracat kısıtlamalarını imzalamadan yasalaşmaya bırakacağını açıklamasının ardından düşüşle açıldı; S&P 500 vadelileri yüzde 0,3, Nasdaq 100 vadelileri yüzde 0,5 geriledi.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/kuresel-piyasalarda-cip-gundemi-3799001","zaman":"28 Ara 08:18"}},
-{"metin":"Ons altın, ABD-Çin çip ticareti gerilimi ve Orta Doğu'daki tırmanış kaynaklı enerji enflasyonu endişeleriyle yüzde 1,5'e varan düşüşle 3 bin 585 dolar civarına indi; dolar endeksi yüzde 0,2 yükseldi.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/altinda-da-cip-gerilimi-3799003","zaman":"28 Ara 08:42"}},
-{"metin":"Brent petrol, Hürmüz Boğazı'ndaki tanker saldırılarının sürmesiyle erken saatlerdeki kayıplarını silerek varil başına 91 dolar civarına çıktı; 2027 için beklenen arz fazlası yükselişi sınırlıyor.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/petrolde-hurmuz-deki-gelismeler-izleniyor-3799002","zaman":"28 Ara 08:25"}},
+{"metin":"ABD'nin Küba'ya yönelik saldırıları ve ileri çip ihracat kısıtlarını içeren yasanın yürürlüğe girmesi, 28 Aralık'ta ABD hisselerinin açılışta düşmesine yol açtı; Dow Jones yüzde 0,16, S&P 500 yüzde 0,48, Nasdaq yüzde 0,62 geriledi.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/us-stocks-open-lower-after-us-strikes-on-cuba-chip-export-curbs-weigh-on-tech-shares/4173780","zaman":"28 Ara"}},
+{"metin":"Trump'ın çip yasasını imzalamadan yasalaşmaya bırakması ABD-Çin teknoloji gerilimi endişesini artırdı; dolar endeksi yüzde 0,2 yükselerek 106,3'e çıktı, ons altın yüzde 0,5 düşüşle 3.614 dolara indi.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/global-markets-open-final-week-of-2026-mostly-lower-as-us-chip-bill-becomes-law-fueling-tensions-with-china/4173227","zaman":"28 Ara"}},
 {"metin":"Bitcoin, ABD'nin Küba'ya yönelik saldırısıyla artan jeopolitik riskler nedeniyle yüzde 4 düşerek 47.600 dolar bandına geriledi.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/bitcoin-fiyati-50-bin-dolarda-tutunamadi-3799067","zaman":"28 Ara 16:59"}}
 ],
 "listeler":{"genel":{"bist":[{"kod":"GARAN","ad":"Garanti BBVA"},{"kod":"AKBNK","ad":"Akbank"},{"kod":"ISCTR","ad":"İş Bankası"},{"kod":"YKBNK","ad":"Yapı Kredi"},{"kod":"KCHOL","ad":"Koç Holding"},{"kod":"SAHOL","ad":"Sabancı Holding"},{"kod":"TUPRS","ad":"Tüpraş"},{"kod":"EREGL","ad":"Erdemir"},{"kod":"SISE","ad":"Şişecam"},{"kod":"FROTO","ad":"Ford Otosan"},{"kod":"THYAO","ad":"Türk Hava Yolları"},{"kod":"PGSUS","ad":"Pegasus"},{"kod":"ASELS","ad":"Aselsan"},{"kod":"BIMAS","ad":"BİM"},{"kod":"TCELL","ad":"Turkcell"}],"dunya":[{"kod":"AAPL","ad":"Apple"},{"kod":"MSFT","ad":"Microsoft"},{"kod":"NVDA","ad":"NVIDIA"},{"kod":"GOOGL","ad":"Alphabet"},{"kod":"AMZN","ad":"Amazon"},{"kod":"META","ad":"Meta"},{"kod":"TSM","ad":"TSMC"},{"kod":"ASML","ad":"ASML"},{"kod":"TSLA","ad":"Tesla"},{"kod":"JPM","ad":"JPMorgan Chase"},{"kod":"BRK.B","ad":"Berkshire Hathaway"},{"kod":"V","ad":"Visa"},{"kod":"2222.SR","ad":"Saudi Aramco"},{"kod":"XOM","ad":"ExxonMobil"},{"kod":"NVO","ad":"Novo Nordisk"}]},
@@ -83,21 +83,14 @@
 ],
 "takvim":{"ekonomi":[],"sirket":[]},
 "maclar":{"bugun":[
-{"lig":"NBA","saat":"","ev":"Toronto Raptors","dep":"New Orleans Pelicans","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}},
-{"lig":"NBA","saat":"","ev":"Boston Celtics","dep":"Cleveland Cavaliers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}},
-{"lig":"NBA","saat":"","ev":"Phoenix Suns","dep":"Golden State Warriors","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}},
-{"lig":"NBA","saat":"","ev":"Denver Nuggets","dep":"Minnesota Timberwolves","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261228","zaman":"28 Ara"}}],
-"dun":[
-{"lig":"Premier Lig","saat":"","ev":"Coventry City","dep":"Chelsea","skor":"1-3","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261227","zaman":"27 Ara"}},
-{"lig":"Premier Lig","saat":"","ev":"Crystal Palace","dep":"Arsenal","skor":"1-1","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261227","zaman":"27 Ara"}},
-{"lig":"Premier Lig","saat":"","ev":"Manchester United","dep":"Nottingham Forest","skor":"2-0","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261227","zaman":"27 Ara"}},
-{"lig":"NBA","saat":"","ev":"Washington Wizards","dep":"Portland Trail Blazers","skor":"123-113","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
-{"lig":"NBA","saat":"","ev":"Atlanta Hawks","dep":"Charlotte Hornets","skor":"107-111","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
-{"lig":"NBA","saat":"","ev":"Utah Jazz","dep":"Indiana Pacers","skor":"114-118","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
-{"lig":"NBA","saat":"","ev":"Brooklyn Nets","dep":"New Orleans Pelicans","skor":"113-110","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
-{"lig":"NBA","saat":"","ev":"Orlando Magic","dep":"Toronto Raptors","skor":"94-84","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
-{"lig":"NBA","saat":"","ev":"Chicago Bulls","dep":"Detroit Pistons","skor":"106-115","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
-{"lig":"NBA","saat":"","ev":"Dallas Mavericks","dep":"Phoenix Suns","skor":"117-109","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}},
-{"lig":"NBA","saat":"","ev":"LA Clippers","dep":"Memphis Grizzlies","skor":"100-122","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard","zaman":"26 Ara"}}
-]}
+{"lig":"NBA","saat":"","ev":"Atlanta Hawks","dep":"Chicago Bulls","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Charlotte Hornets","dep":"Orlando Magic","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Indiana Pacers","dep":"LA Clippers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Dallas Mavericks","dep":"Miami Heat","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Memphis Grizzlies","dep":"San Antonio Spurs","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Oklahoma City Thunder","dep":"Milwaukee Bucks","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Portland Trail Blazers","dep":"Brooklyn Nets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Sacramento Kings","dep":"Philadelphia 76ers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Los Angeles Lakers","dep":"Houston Rockets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}}],
+"dun":[]}
 }
