@@ -1,22 +1,22 @@
 {
-"tarih":"2026-12-29","guncelleme":"2026-12-29T18:40:00+03:00",
+"tarih":"2026-12-30","guncelleme":"2026-12-30T01:20:00+03:00",
 "ozet":"BIST 100, 29 Aralık'ta günü yüzde 3,92 yükselişle 11.475,92 puandan tamamladı; bankacılık endeksi yüzde 2,84, holding endeksi yüzde 2,87 arttı. Bitcoin, ABD'nin Küba'ya yönelik saldırısı ve jeopolitik risklerle 28 Aralık'ta yüzde 4 düşüşle 47.600 dolar bandına geriledi.",
-"bolumler":{"piyasalar":"2026-12-29T18:40:00+03:00","gundem":"2026-12-29T18:40:00+03:00","sirketler":"2026-12-29T18:40:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-29T01:15:00+03:00"},
+"bolumler":{"piyasalar":"2026-12-30T01:20:00+03:00","gundem":"2026-12-29T18:40:00+03:00","sirketler":"2026-12-29T18:40:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-30T01:20:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"11.475,92","birim":"puan","degisim":3.92,"kaynak":{"ad":"AA","url":"https://aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891","zaman":"29 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,65","birim":"TL","degisim":0.05,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088","zaman":"28 Ara 18:30"}},
 {"grup":"tr","ad":"EUR/TRY","deger":"55,33","birim":"TL","degisim":0.24,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasalarda-gunun-ozeti-24-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798757","zaman":"24 Ara 18:30"}},
 {"grup":"tr","ad":"Gram altın","deger":"5.969,48","birim":"TL","degisim":-1.1,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088","zaman":"28 Ara 18:30"}},
 {"grup":"tr","ad":"Ons altın","deger":"3.592,01","birim":"$","degisim":-1.37,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088","zaman":"28 Ara 18:30"}},
-{"grup":"us","ad":"S&P 500","deger":"7.430,93","birim":"puan","degisim":0.71,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara kapanış"}},
-{"grup":"us","ad":"Nasdaq","deger":"25.187,15","birim":"puan","degisim":0.63,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara kapanış"}},
-{"grup":"us","ad":"Dow Jones","deger":"50.539,15","birim":"puan","degisim":0.86,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara kapanış"}},
+{"grup":"us","ad":"S&P 500","deger":"7.418,97","birim":"puan","degisim":-0.16,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
+{"grup":"us","ad":"Nasdaq","deger":"25.090,63","birim":"puan","degisim":-0.38,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
+{"grup":"us","ad":"Dow Jones","deger":"50.481,92","birim":"puan","degisim":-0.11,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
 {"grup":"dunya","ad":"FTSE 100","deger":"10.938,00","birim":"puan","degisim":0.28,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara"}},
 {"grup":"emtia","ad":"Brent petrol","deger":"90,67","birim":"$","degisim":0.02,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara"}},
 {"grup":"emtia","ad":"Gümüş (ons)","deger":"42,57","birim":"$","degisim":1.11,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara"}},
 {"grup":"kripto","ad":"Bitcoin","deger":"48.509","birim":"$","degisim":null,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088","zaman":"28 Ara 18:30"}},
 {"grup":"kripto","ad":"Ethereum","deger":"1.538,93","birim":"$","degisim":null,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088","zaman":"28 Ara 18:30"}},
-{"grup":"faiz","ad":"ABD 10 yıllık","deger":"5,02","birim":"%","degisim":null,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/global-markets-open-final-week-of-2026-mostly-lower-as-us-chip-bill-becomes-law-fueling-tensions-with-china/4173227","zaman":"28 Ara"}},
+{"grup":"faiz","ad":"ABD 10 yıllık","deger":"5,028","birim":"%","degisim":null,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
 {"grup":"faiz","ad":"Dolar endeksi (DXY)","deger":"106,3","birim":"puan","degisim":0.2,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/global-markets-open-final-week-of-2026-mostly-lower-as-us-chip-bill-becomes-law-fueling-tensions-with-china/4173227","zaman":"28 Ara"}}
 ],
 "gundem":[
@@ -80,6 +80,8 @@
 {"borsa":"dunya","kod":"COIN","ad":"Coinbase","gelismeler":[{"tur":"Haber","metin":"Coinbase, bir yazılım hatasından yararlanan kişilerin şirket nakdinin küçük bir kısmını ele geçirdiğini, müşteri fonlarının etkilenmediğini bildirdi.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129","zaman":"27 Ara"}},{"tur":"Haber","metin":"Bloomberg'e göre 25 Aralık'taki bir para yatırma hatasıyla kurumsal nakit küçük bir miktarda çalındı; hata giderildi ve fonların geri alınması için çalışılıyor.","kaynak":{"ad":"Bloomberg (Yahoo Finance)","url":"https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html","zaman":"27 Ara 00:42"}}]}
 ],
 "piyasa_notlari":[
+{"metin":"ABD borsaları 29 Aralık'ta teknoloji hisselerindeki gerileme ve jeopolitik gerilimler arasında düşüşle kapandı: Dow Jones yüzde 0,11 düşüşle 50.481,92, S&P 500 yüzde 0,16 düşüşle 7.418,97, Nasdaq yüzde 0,38 düşüşle 25.090,63 oldu.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
+{"metin":"Aynı seansta VIX korku endeksi yüzde 4,12 artışla 15,43'e, ABD 10 yıllık tahvil faizi yüzde 5,028'e çıktı.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
 {"metin":"BIST 100 günü yüzde 3,92 yükselişle tamamladı; analistler, ABD-Küba hattındaki gerilimin kontrol edilebilir kalabileceği beklentisinin jeopolitik risk algısını bir nebze azalttığını belirtti. Bankacılık endeksi yüzde 2,84, holding endeksi yüzde 2,87, turizm endeksi yüzde 5,66 arttı.","kaynak":{"ad":"AA","url":"https://aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891","zaman":"29 Ara kapanış"}},
 {"metin":"Küresel piyasalar ABD'nin Küba saldırısı, Trump'ın çip ihracat yasasını imzalamadan yasalaşmaya bırakması ve yıl sonu düşük likidite nedeniyle karışık seyretti; Brent yüzde 1,3 artışla 91,3 dolar, ons altın yüzde 0,4 artışla 3.608 dolar oldu, dolar endeksi 106,4 civarında yatay kaldı.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-jeopolitik-ve-ticari-gerilimlerle-karisik-seyrediyor/4174145","zaman":"29 Ara"}},
 {"metin":"28 Aralık'ta gram altın yüzde 1,10 düşüşle 5.969,48 liraya, ons altın yüzde 1,37 düşüşle 3.592,01 dolara gerilerken USD/TRY 51,65 seviyesinde yüzde 0,05 yükseldi.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasa-ozeti-28-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799088","zaman":"28 Ara 18:30"}}
@@ -95,14 +97,13 @@
 ],
 "takvim":{"ekonomi":[],"sirket":[]},
 "maclar":{"bugun":[
-{"lig":"NBA","saat":"","ev":"Atlanta Hawks","dep":"Chicago Bulls","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Charlotte Hornets","dep":"Orlando Magic","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Indiana Pacers","dep":"LA Clippers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Dallas Mavericks","dep":"Miami Heat","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Memphis Grizzlies","dep":"San Antonio Spurs","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Oklahoma City Thunder","dep":"Milwaukee Bucks","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Portland Trail Blazers","dep":"Brooklyn Nets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Sacramento Kings","dep":"Philadelphia 76ers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Los Angeles Lakers","dep":"Houston Rockets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261229","zaman":"29 Ara"}}],
+{"lig":"EuroLeague","saat":"20:30","ev":"Anadolu Efes","dep":"Barcelona","skor":"","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-anadolu-efes-barcelonayi-agirlayacak/4174260","zaman":"29 Ara"}},
+{"lig":"EuroLeague","saat":"22:00","ev":"Bayern Münih","dep":"Beşiktaş Fuzul","skor":"","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/besiktas-fuzul-basketbol-avrupa-liginde-yarin-bayern-munihe-konuk-olacak/4174274","zaman":"29 Ara"}},
+{"lig":"NBA","saat":"","ev":"Detroit Pistons","dep":"New Orleans Pelicans","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"NBA","saat":"","ev":"Toronto Raptors","dep":"Washington Wizards","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"NBA","saat":"","ev":"Chicago Bulls","dep":"Boston Celtics","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"NBA","saat":"","ev":"Phoenix Suns","dep":"Philadelphia 76ers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"NBA","saat":"","ev":"Utah Jazz","dep":"New York Knicks","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"NBA","saat":"","ev":"Golden State Warriors","dep":"Houston Rockets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}}],
 "dun":[]}
 }
