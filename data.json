@@ -1,21 +1,21 @@
 {
-"tarih":"2026-12-30","guncelleme":"2026-12-30T18:35:00+03:00",
+"tarih":"2026-12-31","guncelleme":"2026-12-31T01:20:00+03:00",
 "ozet":"BIST 100, 30 Aralık'ta günü yüzde 0,36 yükselişle 11.516,85 puandan tamamladı; dolar/TL 51,6967, ons altın 3.559,60 dolar oldu.",
-"bolumler":{"piyasalar":"2026-12-30T18:35:00+03:00","gundem":"2026-12-29T18:40:00+03:00","sirketler":"2026-12-29T18:40:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-30T01:20:00+03:00"},
+"bolumler":{"piyasalar":"2026-12-31T01:20:00+03:00","gundem":"2026-12-29T18:40:00+03:00","sirketler":"2026-12-29T18:40:00+03:00","bes":"2026-12-27T10:20:00+03:00","takvim":"2026-12-27T10:20:00+03:00","maclar":"2026-12-31T01:20:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"11.516,85","birim":"puan","degisim":0.36,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,6967","birim":"TL","degisim":0.08,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
 {"grup":"tr","ad":"EUR/TRY","deger":"54,9947","birim":"TL","degisim":-0.30,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
 {"grup":"tr","ad":"Gram altın","deger":"5.916","birim":"TL","degisim":-0.05,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
 {"grup":"tr","ad":"Ons altın","deger":"3.559,60","birim":"$","degisim":-0.13,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
-{"grup":"us","ad":"S&P 500","deger":"7.418,97","birim":"puan","degisim":-0.16,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
-{"grup":"us","ad":"Nasdaq","deger":"25.090,63","birim":"puan","degisim":-0.38,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
-{"grup":"us","ad":"Dow Jones","deger":"50.481,92","birim":"puan","degisim":-0.11,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
+{"grup":"us","ad":"S&P 500","deger":"7.327,07","birim":"puan","degisim":-0.90,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}},
+{"grup":"us","ad":"Nasdaq","deger":"24.695,53","birim":"puan","degisim":-0.97,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}},
+{"grup":"us","ad":"Dow Jones","deger":"49.984,40","birim":"puan","degisim":-0.93,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}},
 {"grup":"dunya","ad":"FTSE 100","deger":"10.938,00","birim":"puan","degisim":0.28,"kaynak":{"ad":"AA","url":"https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535","zaman":"24 Ara"}},
 {"grup":"emtia","ad":"Brent petrol","deger":"85,01","birim":"$","degisim":-4.88,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
 {"grup":"emtia","ad":"Gümüş (ons)","deger":"41,25","birim":"$","degisim":0.27,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
-{"grup":"kripto","ad":"Bitcoin","deger":"48.905","birim":"$","degisim":1.82,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
-{"grup":"kripto","ad":"Ethereum","deger":"1.583","birim":"$","degisim":3.03,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
+{"grup":"kripto","ad":"Bitcoin","deger":"48.264","birim":"$","degisim":0.48,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}},
+{"grup":"kripto","ad":"Ethereum","deger":"1.559","birim":"$","degisim":1.47,"kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}},
 {"grup":"faiz","ad":"ABD 10 yıllık","deger":"5,028","birim":"%","degisim":null,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/americas/us-stocks-close-lower-as-tech-shares-slide-geopolitical-tensions-mount/4174101","zaman":"29 Ara kapanış"}},
 {"grup":"faiz","ad":"Dolar endeksi (DXY)","deger":"106,3","birim":"puan","degisim":0.2,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/en/economy/global-markets-open-final-week-of-2026-mostly-lower-as-us-chip-bill-becomes-law-fueling-tensions-with-china/4173227","zaman":"28 Ara"}}
 ],
@@ -80,9 +80,9 @@
 {"borsa":"dunya","kod":"COIN","ad":"Coinbase","gelismeler":[{"tur":"Haber","metin":"Coinbase, bir yazılım hatasından yararlanan kişilerin şirket nakdinin küçük bir kısmını ele geçirdiğini, müşteri fonlarının etkilenmediğini bildirdi.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129","zaman":"27 Ara"}},{"tur":"Haber","metin":"Bloomberg'e göre 25 Aralık'taki bir para yatırma hatasıyla kurumsal nakit küçük bir miktarda çalındı; hata giderildi ve fonların geri alınması için çalışılıyor.","kaynak":{"ad":"Bloomberg (Yahoo Finance)","url":"https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-hackers-small-amount-214225156.html","zaman":"27 Ara 00:42"}}]}
 ],
 "piyasa_notlari":[
-{"metin":"BIST 100 30 Aralık'ta yüzde 0,36 yükselişle 11.516,85 puana çıktı; önceki kapanış 11.475,90 puandı, işlem hacmi 109,8 milyar lira oldu.","kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
-{"metin":"Sayfadaki piyasa gündemi özetine göre Küba'nın ABD saldırısına askeri karşılık vermemesi gerilimin büyümeyeceği beklentisini pekiştirdi ve Asya ile Avrupa piyasalarında risk iştahını artırdı.","kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}},
-{"metin":"Aynı sayfada Brent petrol yüzde 4,88 düşüşle 85,01 dolar, ons altın yüzde 0,13 düşüşle 3.559,60 dolar, dolar/TL yüzde 0,08 artışla 51,6967 olarak görünüyor.","kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara 18:28"}}
+{"metin":"ABD endeksleri 30 Aralık seansını düşüşle kapattı: S&P 500 yüzde 0,90 ile 7.327,07, Nasdaq yüzde 0,97 ile 24.695,53, Dow Jones yüzde 0,93 ile 49.984,40 puana geriledi.","kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}},
+{"metin":"Aynı sayfadaki özete göre Küba'nın ABD saldırısına askeri karşılık vermemesi gerilimi hafifletti ve Asya ile Avrupa piyasalarında risk iştahını artırdı; DAX yüzde 0,35 yükselişle 26.585,06 puana çıktı.","kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}},
+{"metin":"Kripto piyasasında Bitcoin yüzde 0,48 artışla 48.264 dolara, Ethereum yüzde 1,47 artışla 1.559 dolara çıktı.","kaynak":{"ad":"Aposto","url":"https://aposto.com/piyasalar/kapanis/2026-12-30","zaman":"30 Ara kapanış"}}
 ],
 "listeler":{"genel":{"bist":[{"kod":"GARAN","ad":"Garanti BBVA"},{"kod":"AKBNK","ad":"Akbank"},{"kod":"ISCTR","ad":"İş Bankası"},{"kod":"YKBNK","ad":"Yapı Kredi"},{"kod":"KCHOL","ad":"Koç Holding"},{"kod":"SAHOL","ad":"Sabancı Holding"},{"kod":"TUPRS","ad":"Tüpraş"},{"kod":"EREGL","ad":"Erdemir"},{"kod":"SISE","ad":"Şişecam"},{"kod":"FROTO","ad":"Ford Otosan"},{"kod":"THYAO","ad":"Türk Hava Yolları"},{"kod":"PGSUS","ad":"Pegasus"},{"kod":"ASELS","ad":"Aselsan"},{"kod":"BIMAS","ad":"BİM"},{"kod":"TCELL","ad":"Turkcell"}],"dunya":[{"kod":"AAPL","ad":"Apple"},{"kod":"MSFT","ad":"Microsoft"},{"kod":"NVDA","ad":"NVIDIA"},{"kod":"GOOGL","ad":"Alphabet"},{"kod":"AMZN","ad":"Amazon"},{"kod":"META","ad":"Meta"},{"kod":"TSM","ad":"TSMC"},{"kod":"ASML","ad":"ASML"},{"kod":"TSLA","ad":"Tesla"},{"kod":"JPM","ad":"JPMorgan Chase"},{"kod":"BRK.B","ad":"Berkshire Hathaway"},{"kod":"V","ad":"Visa"},{"kod":"2222.SR","ad":"Saudi Aramco"},{"kod":"XOM","ad":"ExxonMobil"},{"kod":"NVO","ad":"Novo Nordisk"}]},
 "benim":{"bist":[{"kod":"TUPRS","ad":"Tüpraş"},{"kod":"ASELS","ad":"Aselsan"},{"kod":"KCHOL","ad":"Koç Holding"},{"kod":"PGSUS","ad":"Pegasus"},{"kod":"BIMAS","ad":"BİM"},{"kod":"ENJSA","ad":"Enerjisa"},{"kod":"SISE","ad":"Şişecam"},{"kod":"SAHOL","ad":"Sabancı Holding"},{"kod":"TCELL","ad":"Turkcell"},{"kod":"EREGL","ad":"Erdemir"},{"kod":"FROTO","ad":"Ford Otosan"},{"kod":"VESTL","ad":"Vestel"},{"kod":"MIATK","ad":"MIA Teknoloji"}],"dunya":[{"kod":"VOO","ad":"Vanguard S&P 500 ETF"},{"kod":"TSLA","ad":"Tesla"},{"kod":"MSTR","ad":"Strategy"},{"kod":"AMZN","ad":"Amazon"},{"kod":"NVDA","ad":"NVIDIA"},{"kod":"AAPL","ad":"Apple"},{"kod":"COIN","ad":"Coinbase"},{"kod":"MSFT","ad":"Microsoft"},{"kod":"GOOGL","ad":"Alphabet"},{"kod":"V","ad":"Visa"},{"kod":"MA","ad":"Mastercard"}]}},
@@ -95,13 +95,19 @@
 ],
 "takvim":{"ekonomi":[],"sirket":[]},
 "maclar":{"bugun":[
-{"lig":"EuroLeague","saat":"20:30","ev":"Anadolu Efes","dep":"Barcelona","skor":"","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-anadolu-efes-barcelonayi-agirlayacak/4174260","zaman":"29 Ara"}},
-{"lig":"EuroLeague","saat":"22:00","ev":"Bayern Münih","dep":"Beşiktaş Fuzul","skor":"","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/spor/besiktas-fuzul-basketbol-avrupa-liginde-yarin-bayern-munihe-konuk-olacak/4174274","zaman":"29 Ara"}},
-{"lig":"NBA","saat":"","ev":"Detroit Pistons","dep":"New Orleans Pelicans","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
-{"lig":"NBA","saat":"","ev":"Toronto Raptors","dep":"Washington Wizards","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
-{"lig":"NBA","saat":"","ev":"Chicago Bulls","dep":"Boston Celtics","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
-{"lig":"NBA","saat":"","ev":"Phoenix Suns","dep":"Philadelphia 76ers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
-{"lig":"NBA","saat":"","ev":"Utah Jazz","dep":"New York Knicks","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}},
-{"lig":"NBA","saat":"","ev":"Golden State Warriors","dep":"Houston Rockets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261230","zaman":"30 Ara"}}],
-"dun":[]}
+{"lig":"NBA","saat":"","ev":"Charlotte Hornets","dep":"San Antonio Spurs","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"Atlanta Hawks","dep":"Milwaukee Bucks","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"Cleveland Cavaliers","dep":"LA Clippers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"Indiana Pacers","dep":"Orlando Magic","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"Minnesota Timberwolves","dep":"Denver Nuggets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"Sacramento Kings","dep":"Brooklyn Nets","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"New Orleans Pelicans","dep":"Los Angeles Lakers","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"Oklahoma City Thunder","dep":"Miami Heat","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}},
+{"lig":"NBA","saat":"","ev":"Phoenix Suns","dep":"New York Knicks","skor":"","gece":true,"kaynak":{"ad":"ESPN","url":"https://www.espn.com/nba/scoreboard/_/date/20261231","zaman":"31 Ara"}}],
+"dun":[
+{"lig":"Premier Lig","saat":"","ev":"Ipswich","dep":"Chelsea","skor":"0-4","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Crystal Palace","dep":"Bournemouth","skor":"0-2","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Fulham","dep":"Arsenal","skor":"1-2","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Manchester United","dep":"Sunderland","skor":"2-0","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261230","zaman":"30 Ara"}},
+{"lig":"Premier Lig","saat":"","ev":"Newcastle United","dep":"Nottingham Forest","skor":"2-2","kaynak":{"ad":"ESPN","url":"https://www.espn.com/soccer/scoreboard/_/date/20261230","zaman":"30 Ara"}}]}
 }
