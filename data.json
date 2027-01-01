@@ -1,7 +1,7 @@
 {
-"tarih":"2027-01-01","guncelleme":"2027-01-01T02:10:00+03:00",
+"tarih":"2027-01-02","guncelleme":"2027-01-02T02:15:00+03:00",
 "ozet":"BIST 100 endeksi yılın son işlem günü olan 31 Aralık'ta yüzde 2,13 yükselişle 11.762,39 puandan kapanırken, Brent petrol Orta Doğu kaynaklı arz endişeleriyle yaklaşık yüzde 5,6 artışla 89,06 dolara çıktı.",
-"bolumler":{"piyasalar":"2027-01-01T02:10:00+03:00","gundem":"2026-12-31T18:45:00+03:00","sirketler":"2026-12-31T18:45:00+03:00","bes":"2026-12-31T10:25:00+03:00","takvim":"2026-12-31T10:25:00+03:00","maclar":"2027-01-01T02:10:00+03:00"},
+"bolumler":{"piyasalar":"2027-01-01T02:10:00+03:00","gundem":"2026-12-31T18:45:00+03:00","sirketler":"2026-12-31T18:45:00+03:00","bes":"2026-12-31T10:25:00+03:00","takvim":"2026-12-31T10:25:00+03:00","maclar":"2027-01-02T02:15:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"11.762,39","birim":"puan","degisim":2.13,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244","zaman":"31 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,70","birim":"TL","degisim":0.05,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasalarda-gunun-ozeti-30-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799260","zaman":"30 Ara 18:30"}},
@@ -69,5 +69,26 @@
 {"baslik":"THY Airbus A350 siparişlerinde değişikliğe gitti","ozet":"THY 25 A350-900 siparişini A350-1000'e çevirecek, 10 A350F kargo uçağı için kesin sipariş verecek; karar KAP'ta duyuruldu.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285","zaman":"30 Ara 23:32"}}
 ],
 "takvim":{"ekonomi":[],"sirket":[]},
-"maclar":{"bugun":[],"dun":[]}
+"maclar":{"bugun":[
+{"lig":"Premier Lig","saat":"15:30","ev":"Brighton","dep":"Manchester United","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Arsenal","dep":"Ipswich Town","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Liverpool","dep":"Coventry","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Brentford","dep":"Crystal Palace","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Nottingham Forest","dep":"Fulham","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Premier Lig","saat":"18:00","ev":"Sunderland","dep":"Hull City","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Premier Lig","saat":"20:30","ev":"Bournemouth","dep":"Aston Villa","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"La Liga","saat":"16:00","ev":"Rayo Vallecano","dep":"Atlético Madrid","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"La Liga","saat":"18:15","ev":"Levante","dep":"Valencia","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"La Liga","saat":"20:30","ev":"Real Sociedad","dep":"Osasuna","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"La Liga","saat":"23:00","ev":"Espanyol","dep":"Barcelona","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Serie A","saat":"14:30","ev":"Cagliari","dep":"Genoa","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Serie A","saat":"17:00","ev":"Fiorentina","dep":"Lazio","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Serie A","saat":"17:00","ev":"Torino","dep":"Venezia","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Serie A","saat":"20:00","ev":"Roma","dep":"Frosinone","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"Serie A","saat":"22:45","ev":"Monza","dep":"Milan","skor":"","kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/futbol/galeri-yilbasinda-mac-var-mi-31-aralik-ve-1-ocakta-hangi-maclar-oynanacak-bugun-hangi-maclar-var-hangi-kanalda-yilbasi-haftasi-canli-yayin-2649752","zaman":"31 Ara 16:41"}},
+{"lig":"NBA","saat":"04:30","ev":"Dallas Mavericks","dep":"Houston Rockets","skor":"","gece":true,"kaynak":{"ad":"Fanatik","url":"https://www.fanatik.com.tr/basketbol/euroleague-nba-ve-dart-dunya-sampiyonasi-programi-fenerbahce-beko-anadolu-efes-ve-besiktasin-euroleague-maclari-ne-zaman-2649927","zaman":"31 Ara 16:41"}}
+],
+"dun":[
+{"lig":"Premier Lig","saat":"","ev":"Leeds United","dep":"Everton","skor":"3-1","kaynak":{"ad":"NTV Spor","url":"https://www.ntvspor.net/futbol/leeds-uniteda-ilk-yaridaki-3-gol-yetti-yeni-yila-galibiyetle-basladi-435753","zaman":"2 Oca 00:55"}}
+]}
 }
