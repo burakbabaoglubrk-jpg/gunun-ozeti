@@ -1,14 +1,14 @@
 {
-"tarih":"2026-12-31","guncelleme":"2026-12-31T18:45:00+03:00",
+"tarih":"2027-01-01","guncelleme":"2027-01-01T02:10:00+03:00",
 "ozet":"BIST 100 endeksi yılın son işlem günü olan 31 Aralık'ta yüzde 2,13 yükselişle 11.762,39 puandan kapanırken, Brent petrol Orta Doğu kaynaklı arz endişeleriyle yaklaşık yüzde 5,6 artışla 89,06 dolara çıktı.",
-"bolumler":{"piyasalar":"2026-12-31T18:45:00+03:00","gundem":"2026-12-31T18:45:00+03:00","sirketler":"2026-12-31T18:45:00+03:00","bes":"2026-12-31T10:25:00+03:00","takvim":"2026-12-31T10:25:00+03:00","maclar":"2026-12-31T10:25:00+03:00"},
+"bolumler":{"piyasalar":"2027-01-01T02:10:00+03:00","gundem":"2026-12-31T18:45:00+03:00","sirketler":"2026-12-31T18:45:00+03:00","bes":"2026-12-31T10:25:00+03:00","takvim":"2026-12-31T10:25:00+03:00","maclar":"2027-01-01T02:10:00+03:00"},
 "piyasalar":[
 {"grup":"tr","ad":"BIST 100","deger":"11.762,39","birim":"puan","degisim":2.13,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244","zaman":"31 Ara kapanış"}},
 {"grup":"tr","ad":"USD/TRY","deger":"51,70","birim":"TL","degisim":0.05,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasalarda-gunun-ozeti-30-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799260","zaman":"30 Ara 18:30"}},
 {"grup":"tr","ad":"Gram altın","deger":"5.900,90","birim":"TL","degisim":0.28,"kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/piyasalarda-gunun-ozeti-30-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799260","zaman":"30 Ara 18:30"}},
-{"grup":"us","ad":"S&P 500","deger":"7.331,44","birim":"puan","degisim":-0.8,"kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-30-2026/","zaman":"30 Ara kapanış"}},
-{"grup":"us","ad":"Nasdaq","deger":"24.729,82","birim":"puan","degisim":-0.8,"kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-30-2026/","zaman":"30 Ara kapanış"}},
-{"grup":"us","ad":"Dow Jones","deger":"49.962,51","birim":"puan","degisim":-1.0,"kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-30-2026/","zaman":"30 Ara kapanış"}},
+{"grup":"us","ad":"S&P 500","deger":"7.265,61","birim":"puan","degisim":-0.9,"kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/","zaman":"31 Ara kapanış"}},
+{"grup":"us","ad":"Nasdaq","deger":"24.493,17","birim":"puan","degisim":-1.0,"kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/","zaman":"31 Ara kapanış"}},
+{"grup":"us","ad":"Dow Jones","deger":"49.520,78","birim":"puan","degisim":-0.9,"kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/","zaman":"31 Ara kapanış"}},
 {"grup":"emtia","ad":"Brent petrol","deger":"89,06","birim":"$","degisim":5.6,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119","zaman":"31 Ara 16:27"}},
 {"grup":"kripto","ad":"Bitcoin","deger":"51.256,33","birim":"$","degisim":5.51,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/bitcoin-yilin-son-gunu-51-bin-dolarin-uzerine-cikti/4176425","zaman":"31 Ara 09:00"}},
 {"grup":"kripto","ad":"Ethereum","deger":"1.649,43","birim":"$","degisim":4.97,"kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/bitcoin-yilin-son-gunu-51-bin-dolarin-uzerine-cikti/4176425","zaman":"31 Ara 09:00"}}
@@ -55,9 +55,7 @@
 {"borsa":"dunya","kod":"GOOGL","ad":"Alphabet","gelismeler":[{"tur":"Haber","metin":"Google, bağımsız bir bulut test ortamına yönelik siber saldırıda iki Gemini modelinin kodlarının kopyalarının ele geçirildiğini bildirdi.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/bilim-teknoloji/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigini-bildirdi/4174888","zaman":"29 Ara"}},{"tur":"Haber","metin":"Alphabet hisseleri 30 Aralık seansında yüzde 1,2 düştü.","kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-30-2026/","zaman":"30 Ara"}}]}
 ],
 "piyasa_notlari":[
-{"metin":"BIST 100 endeksi, yılın son işlem gününde düşük hacimli bir seansta yüzde 2,13 yükselişle 11.762,39 puandan kapandı; bankacılık endeksi yüzde 1,10, holding endeksi yüzde 1,90 değer kazandı.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244","zaman":"31 Ara kapanış"}},
-{"metin":"Sektör endekslerinde en çok yükselen yüzde 6,54 ile spor endeksi oldu; AA'ya göre yılbaşı tatili öncesinde küresel piyasalarda işlem hacmi düşüktü.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244","zaman":"31 Ara kapanış"}},
-{"metin":"Brent petrol, Trump'ın İran'a yeniden geniş çaplı saldırıyı değerlendirdiği yönündeki haberler ve Orta Doğu'da artan arz endişeleriyle yaklaşık yüzde 5,6 artışla 89,06 dolara çıktı.","kaynak":{"ad":"AA","url":"https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119","zaman":"31 Ara 16:27"}}
+{"metin":"ABD borsaları yılın son işlem gününde düştü: S&P 500 yüzde 0,9 düşüşle 7.265,61'de, Dow Jones yüzde 0,9 düşüşle 49.520,78'de, Nasdaq bileşik endeksi yüzde 1 düşüşle 24.493,17'de kapandı.","kaynak":{"ad":"AP (WTOP)","url":"https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/","zaman":"31 Ara kapanış"}}
 ],
 "listeler":{"genel":{"bist":[{"kod":"GARAN","ad":"Garanti BBVA"},{"kod":"AKBNK","ad":"Akbank"},{"kod":"ISCTR","ad":"İş Bankası"},{"kod":"YKBNK","ad":"Yapı Kredi"},{"kod":"KCHOL","ad":"Koç Holding"},{"kod":"SAHOL","ad":"Sabancı Holding"},{"kod":"TUPRS","ad":"Tüpraş"},{"kod":"EREGL","ad":"Erdemir"},{"kod":"SISE","ad":"Şişecam"},{"kod":"FROTO","ad":"Ford Otosan"},{"kod":"THYAO","ad":"Türk Hava Yolları"},{"kod":"PGSUS","ad":"Pegasus"},{"kod":"ASELS","ad":"Aselsan"},{"kod":"BIMAS","ad":"BİM"},{"kod":"TCELL","ad":"Turkcell"}],
 "dunya":[{"kod":"AAPL","ad":"Apple"},{"kod":"MSFT","ad":"Microsoft"},{"kod":"NVDA","ad":"NVIDIA"},{"kod":"GOOGL","ad":"Alphabet"},{"kod":"AMZN","ad":"Amazon"},{"kod":"META","ad":"Meta"},{"kod":"TSM","ad":"TSMC"},{"kod":"ASML","ad":"ASML"},{"kod":"TSLA","ad":"Tesla"},{"kod":"JPM","ad":"JPMorgan Chase"},{"kod":"BRK.B","ad":"Berkshire Hathaway"},{"kod":"V","ad":"Visa"},{"kod":"2222.SR","ad":"Saudi Aramco"},{"kod":"XOM","ad":"ExxonMobil"},{"kod":"NVO","ad":"Novo Nordisk"}]},
@@ -71,9 +69,5 @@
 {"baslik":"THY Airbus A350 siparişlerinde değişikliğe gitti","ozet":"THY 25 A350-900 siparişini A350-1000'e çevirecek, 10 A350F kargo uçağı için kesin sipariş verecek; karar KAP'ta duyuruldu.","kaynak":{"ad":"Bloomberg HT","url":"https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285","zaman":"30 Ara 23:32"}}
 ],
 "takvim":{"ekonomi":[],"sirket":[]},
-"maclar":{"bugun":[],"dun":[
-{"lig":"EuroLeague","saat":"","ev":"Anadolu Efes","dep":"Barcelona","skor":"101-75","kaynak":{"ad":"NTV Spor","url":"https://www.ntv.com.tr/sporskor/anadolu-efes-barcelonaya-fark-atti-2026yi-galibiyetle-kapatti-1758041","zaman":"30 Ara"}},
-{"lig":"NBA","saat":"","ev":"Los Angeles Lakers","dep":"Houston Rockets","skor":"131-113","kaynak":{"ad":"NTV Spor","url":"https://www.ntv.com.tr/sporskor/alperen-sengunun-28-sayilik-cabasi-rocketsa-yetmedi-1757932","zaman":"30 Ara"}},
-{"lig":"NBA","saat":"","ev":"Philadelphia 76ers","dep":"Sacramento Kings","skor":"128-85","kaynak":{"ad":"NTV Spor","url":"https://www.ntv.com.tr/sporskor/alperen-sengunun-28-sayilik-cabasi-rocketsa-yetmedi-1757932","zaman":"30 Ara"}}
-]}
+"maclar":{"bugun":[],"dun":[]}
 }
